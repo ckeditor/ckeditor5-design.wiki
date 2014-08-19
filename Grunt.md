@@ -1,4 +1,4 @@
-Status: **Working Draft**
+Status: **Working Draft** ([#2](https://github.com/ckeditor/v5-protos/issues/2))
 
 ***
 
