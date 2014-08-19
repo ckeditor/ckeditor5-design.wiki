@@ -1,1 +1,4 @@
-Welcome to the v5-protos wiki!
+### Coding Standards
+
+* [Versioning](Versioning)
+* [Grunt](Grunt)
