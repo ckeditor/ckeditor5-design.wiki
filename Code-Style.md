@@ -1,6 +1,4 @@
-## 1. Basics
-
-### 1.1 Whitespace
+### Whitespace
 
 * **No trailing spaces**. Empty lines should not contain any spaces.
 * **LF for line endings**. Never CRLF.
@@ -44,7 +42,7 @@ for ( var i = 0; i < 100; i++ ) {
 }
 ```
 
-### 1.2 Indentation
+### Indentation
 
 * Indentation with **TAB**, for both code and comments. Never use spaces.
 * **TAB** is **4 spaces**.
@@ -69,6 +67,18 @@ var a,
 	c = foo();
 ```
 
+```javascript
+switch ( a ) {
+	case 1:
+		// Statements
+		break;
+	case 2:
+		// Statements
+	default:
+		// Statements	
+}
+```
+
 **Multiple lines condition**. Use **one tab** for each line:
 
 ```javascript
@@ -81,8 +91,119 @@ while ( some != really.complex &&
 	( multiple == lines ) )
 ```
 
-### Curly Braces
+### Braces
+
+Braces **start at the same line** as the head statement and end aligned with it:
+
+```javascript
+function a() {
+	// Statements
+}
+
+if ( a ) {
+	// Statements
+} else if ( b ) {
+	// Statements
+} else {
+	// Statements
+}
+
+try {
+	// Statements
+} catch ( e ) {
+	// Statements
+}
+```
 
 ### Strict Mode
 
-### Variable Naming
+* Strict mode **must be enforced**.
+
+The following must be the **first line in every JavaScript file**, after header comments:
+
+```javascript
+'use strict';
+```
+
+### Naming
+
+Variable, functions and parameters must be named in [lower camel case](http://en.wikipedia.org/wiki/CamelCase):
+
+```javascript
+var a,
+	myLongNamedVariable = true;
+
+function foo() {
+}
+
+function longNamedFunction( example, longNamedParemeter ) {
+}
+```
+
+Classes must be named in [upper camel case](http://en.wikipedia.org/wiki/CamelCase):
+
+```javascript
+function MyClass() {
+}
+
+var a = new MyClass();
+```
+
+Namespacing variables must be named [all caps](http://en.wikipedia.org/wiki/All_caps):
+
+```javascript
+// The main entry point of the CKEditor API
+var CKEDITOR = {};
+```
+
+### Strings
+
+Use **single quotes**:
+
+```javascript
+var a = 'I\'m an example for quotes';
+```
+
+Long strings should be **concatenated with plus** (`+`):
+
+```javascript
+var html = '<p>' +
+	'Some text' +
+	'</p>';
+```
+
+### Comments
+
+* Comments are always **preceded by a blank line**.
+* Comments start with a **capital first letter**, but don't require a period at the end, unless you're writing full sentences.
+* There must be a **single space at the start** of the text, right after the comment token.
+
+**Block comments** (`/* ... */`) are used for **documentation only**. Asterisks aligned with space:
+
+```javascript
+/**
+ * Documentation for the following method.
+ * @returns {Object} Something.
+ */
+someMethod: function() {
+	// Statements
+}
+```
+
+All **other comments** use **line comments** (```//```):
+
+```javascript
+// Comment about the following statement.
+foo();
+
+// Multiple line comments
+// go through several
+// line comments as well.
+```
+
+**Comments related to tickets/issues**, should not describe the whole issue fully. A short description should be used, together with the ticket number in parenthesis:
+
+```javascript
+// Do this otherwise because of an IE bug. (#123)
+foo();
+```
