@@ -1,3 +1,7 @@
+Status: **Working Draft** ([#5](//github.com/ckeditor/v5-protos/issues/5))
+
+***
+
 [Whitespace](#whitespace)<br>
 [Indentation](#indentation)<br>
 [Braces](#braces)<br>
