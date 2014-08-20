@@ -52,6 +52,8 @@ for ( var i = 0; i < 100; i++ ) {
 }
 ```
 
+***
+
 ### Indentation
 
 * Indentation with **TAB**, for both code and comments. Never use spaces.
@@ -101,6 +103,8 @@ while ( some != really.complex &&
 	( multiple == lines ) )
 ```
 
+***
+
 ### Braces
 
 Braces **start at the same line** as the head statement and end aligned with it:
@@ -125,6 +129,8 @@ try {
 }
 ```
 
+***
+
 ### Strict Mode
 
 * Strict mode **must be enforced**.
@@ -134,6 +140,8 @@ The following must be the **first line in every JavaScript file**, after header 
 ```javascript
 'use strict';
 ```
+
+***
 
 ### Naming
 
@@ -166,6 +174,8 @@ Namespacing variables must be named [all caps](http://en.wikipedia.org/wiki/All_
 var CKEDITOR = {};
 ```
 
+***
+
 ### Strings
 
 Use **single quotes**:
@@ -181,6 +191,8 @@ var html = '<p>' +
 	'Some text' +
 	'</p>';
 ```
+
+***
 
 ### Comments
 
