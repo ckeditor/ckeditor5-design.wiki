@@ -37,3 +37,6 @@ If any build is created, it should be placed in this folder.
 
 **/dev/**<br>
 If necessary, any development exclusive scripts or tools are to be placed here.
+
+**{module|group}/tests/**<br>
+The place for tests. It's final placement is per project. It can either stay in the project root or inside sub-directories that represent parts of the project, like modules or plugins.
