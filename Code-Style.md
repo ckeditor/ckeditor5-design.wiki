@@ -1,3 +1,13 @@
+[Whitespace](#whitespace)<br>
+[Indentation](#indentation)<br>
+[Braces](#braces)<br>
+[Strict Mode](#strict-mode)<br>
+[Naming](#naming)<br>
+[Strings](#strings)<br>
+[Comments](#comments)
+
+***
+
 ### Whitespace
 
 * **No trailing spaces**. Empty lines should not contain any spaces.
