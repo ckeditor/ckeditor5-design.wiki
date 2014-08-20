@@ -1,5 +1,3 @@
-# Code Style
-
 ## 1. Basics
 
 ### 1.1 Whitespace
