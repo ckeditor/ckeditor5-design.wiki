@@ -19,7 +19,6 @@ foo( bar() );
 ( function() {
 	// Closure code
 } )(); 
-
 ```
 
 No whitespace for **empty parenthesis**:
@@ -30,7 +29,6 @@ var a = function() {
 };
 
 a();
-
 ```
 
 No whitespace **before colon and semicolon**:
@@ -44,7 +42,6 @@ a( 1, 2, 3 );
 for ( var i = 0; i < 100; i++ ) {
 	// Statements
 }
-
 ```
 
 ### 1.2 Indentation
