@@ -191,8 +191,16 @@ var a = 'I\'m an example for quotes';
 Long strings should be **concatenated with plus** (`+`):
 
 ```javascript
-var html = '<p>' +
-	'Some text' +
+var html = 'Line 1\n' +
+	'Line 2\n' +
+	'Line 3';
+```
+Strings of HTML should use indentation for readability:
+
+```javascript
+var html = 
+	'<p>' +
+		'<span>' + a + '</span>' +
 	'</p>';
 ```
 
