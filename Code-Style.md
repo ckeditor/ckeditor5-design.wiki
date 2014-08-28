@@ -61,7 +61,7 @@ for ( var i = 0; i < 100; i++ ) {
 ### Indentation
 
 * Indentation with **TAB**, for both code and comments. Never use spaces.
-* **TAB** is **4 spaces**.
+* If you want to have the code readable, set **TAB** to **4 spaces** in your IDE.
 
 ```javascript
 ( function() {
