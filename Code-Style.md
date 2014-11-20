@@ -149,7 +149,7 @@ The following must be the **first line in every JavaScript file**, after header 
 
 ### Naming
 
-Variable, functions and parameters must be named in [lower camel case](http://en.wikipedia.org/wiki/CamelCase):
+Variable, functions, namespaces, parameters and all undocumented cases must be named in [lowerCamelCase](http://en.wikipedia.org/wiki/CamelCase):
 
 ```javascript
 var a,
@@ -158,11 +158,14 @@ var a,
 function foo() {
 }
 
-function longNamedFunction( example, longNamedParemeter ) {
+function longNamedFunction( example, longNamedParameter ) {
 }
+
+CKE.ui;  // Namespace
+CKE.longNamedNamespace;
 ```
 
-Classes must be named in [upper camel case](http://en.wikipedia.org/wiki/CamelCase):
+Classes must be named in [UpperCamelCase](http://en.wikipedia.org/wiki/CamelCase):
 
 ```javascript
 function MyClass() {
@@ -171,11 +174,17 @@ function MyClass() {
 var a = new MyClass();
 ```
 
-Namespacing variables must be named [all caps](http://en.wikipedia.org/wiki/All_caps):
+Global namespacing variables must be named [ALLCAPS](http://en.wikipedia.org/wiki/All_caps):
 
 ```javascript
 // The main entry point of the CKEditor API
-var CKEDITOR = {};
+var CKE = {};
+```
+
+Module dependencies parameter naming follows above conventions, depending on the expected type to be returned:
+
+```javascript
+CKE.define( [ 'ckeditor', 'tools', 'mvc/model' ], function( CKE, tools, Model ) {} );
 ```
 
 ***
