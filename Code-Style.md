@@ -2,6 +2,7 @@ Status: **Working Draft** ([#5](//github.com/ckeditor/v5-protos/issues/5))
 
 ***
 
+[General](#general)<br>
 [Whitespace](#whitespace)<br>
 [Indentation](#indentation)<br>
 [Braces](#braces)<br>
@@ -12,11 +13,14 @@ Status: **Working Draft** ([#5](//github.com/ckeditor/v5-protos/issues/5))
 
 ***
 
+### General
+
+* **LF for line endings**. Never CRLF.
+* Recommended line length is **120** chars with maximum 140 chars.
+
 ### Whitespace
 
 * **No trailing spaces**. Empty lines should not contain any spaces.
-* **LF for line endings**. Never CRLF.
-* Recommended line length is **120** chars with maximum 140 chars.
 
 Whitespace **inside parenthesis** and **before and after operators**:
 
