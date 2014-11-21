@@ -16,7 +16,7 @@ Status: **Working Draft** ([#5](//github.com/ckeditor/v5-protos/issues/5))
 ### General
 
 * **LF for line endings**. Never CRLF.
-* Recommended line length is **120** chars with maximum 140 chars.
+* Recommended **line length is 120 chars** with maximum 140 chars.
 
 ### Whitespace
 
