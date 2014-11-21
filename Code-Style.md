@@ -166,8 +166,8 @@ function foo() {
 function longNamedFunction( example, longNamedParameter ) {
 }
 
-CKE.ui;  // Namespace
-CKE.longNamedNamespace;
+CKEDITOR.ui;  // Namespace
+CKEDITOR.longNamedNamespace;
 ```
 
 Classes must be named in [UpperCamelCase](http://en.wikipedia.org/wiki/CamelCase):
@@ -179,11 +179,18 @@ function MyClass() {
 var a = new MyClass();
 ```
 
-Global namespacing variables must be named [ALLCAPS](http://en.wikipedia.org/wiki/All_caps):
+Global namespacing variables must be named in [ALLCAPS](http://en.wikipedia.org/wiki/All_caps):
 
 ```javascript
 // The main entry point of the CKEditor API
-var CKE = {};
+var CKEDITOR = {};
+```
+
+Constant-like properties must be named in [ALLCAPS](http://en.wikipedia.org/wiki/All_caps) with words separated by underscore:
+
+```javascript
+CKEDITOR.ENTER_P;
+CKEDITOR.ENTER_BR;
 ```
 
 Module dependencies parameter naming follows above conventions, depending on the expected type to be returned:
