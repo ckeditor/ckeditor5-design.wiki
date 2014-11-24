@@ -30,8 +30,9 @@ require( [ '<ckeditor_distro_path>/ckeditor' ], function( CKEDITOR ) {
 	CKEDITOR.create( 'element_id' );
 } );
 ```
+## Plugins and AMD
 
-## Plugins Coding
+### Plugins Coding
 
 When coding plugins, the following AMD define pattern must be used:
 
@@ -53,7 +54,7 @@ Note that plugin dependencies (e.g. "pluginX" and "pluginY") are not loaded here
 
 In any case, if a plugin exposes methods to be called directly, it is valid to include `plugin!<some_plugin>` in the dependencies list.
 
-## Plugins Loading
+### Plugins Loading
 
 When an editor instance is created, the `editor.config.plugins` configuration is read and all plugins defined in it are loaded as "AMD requires" by CKEditor. Once all plugins are loaded, an instance of the plugin class is created for each plugin and their `init()` method is called, taking in consideration their `deps` property so dependencies are called first.
 
