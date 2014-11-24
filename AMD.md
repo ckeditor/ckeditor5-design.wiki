@@ -10,12 +10,12 @@ The CKEditor API provides two main methods for AMD: `CKEDITOR.define` and `CKEDI
 
 CKEditor designed code, like its code, plugins, etc., must always use `CKEDITOR.define` and `CKEDITOR.require` for loading CKEditor modules. The following are the paths resolution scheme for the development code:
 
- * *Root* -> `ckeditor-core/src/`<br>
-   E.g. `'tools/utils'` points to `ckeditor-core/src/tools/utils.js`
+ * *Root* -> `node_modules/ckeditor-core/src/`<br>
+   E.g. `'tools/utils'` points to `node_modules/ckeditor-core/src/tools/utils.js`
    
- * `plugin!<plugin_name>` -> `ckeditor-plugin-<plugin_name>/src/`<br>
-   E.g. `'plugin!image'` points to `ckeditor-plugin-image/src/image.js`<br>
-   E.g. `'plugin!image/something'` points to `ckeditor-plugin-image/src/something.js`
+ * `plugins!<plugin_name>` -> `node_modules/ckeditor-plugin-<plugin_name>/src/`<br>
+   E.g. `'plugins!image'` points to `node_modules/ckeditor-plugin-image/src/image.js`<br>
+   E.g. `'plugins!image/something'` points to `node_modules/ckeditor-plugin-image/src/something.js`
 
 ## The "ckeditor" Module
 
@@ -37,7 +37,7 @@ require( [ '<ckeditor_distro_path>/ckeditor' ], function( CKEDITOR ) {
 When coding plugins, the following AMD define pattern must be used:
 
 ```js
-CKEDITOR.define( 'plugin!<plugin_name>', [ 'mvc/plugin' ], function( Plugin ) {
+CKEDITOR.define( 'plugins!<plugin_name>', [ 'mvc/plugin' ], function( Plugin ) {
 	// Returns an instance of the "Plugin" class.
 	return Plugin.extend( {
 		// Dependencies on other plugins.
@@ -52,7 +52,7 @@ CKEDITOR.define( 'plugin!<plugin_name>', [ 'mvc/plugin' ], function( Plugin ) {
 
 Note that plugin dependencies (e.g. "pluginX" and "pluginY") are not loaded here as AMD dependencies. That's because this would make it impossible to call `init()` in the right dependency order.
 
-In any case, if a plugin exposes methods to be called directly, it is valid to include `plugin!<some_plugin>` in the dependencies list.
+In any case, if a plugin exposes methods to be called directly, it is valid to include `plugins!<some_plugin>` in the dependencies list.
 
 ### Plugins Loading
 
