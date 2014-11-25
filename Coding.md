@@ -1,4 +1,4 @@
-## Ecmascript 5 (ES5)
+## ECMAScript 5 (ES5)
 
 With CKEditor 5 we're adhering to the most up-to-date web standards to design and develop a powerful and modern application. Because of this, in fact, we opted to support modern browsers, exclusively.
 
