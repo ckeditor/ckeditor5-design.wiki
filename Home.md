@@ -10,3 +10,4 @@
 
 * [Modularity and Namespacing](//github.com/ckeditor/v5-protos/wiki/Modularity-and-Namespacing)
  * [AMD](//github.com/ckeditor/v5-protos/wiki/AMD)
+* [MVC](//github.com/ckeditor/v5-protos/wiki/MVC)
