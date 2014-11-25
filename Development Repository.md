@@ -1,5 +1,3 @@
-CKEditor 5 Development Code
-
 ## Components
 
 CKEditor 5 is a big project composed by several components, all them spread around dozens of different repositories:
