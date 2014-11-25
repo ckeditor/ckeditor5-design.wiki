@@ -1,8 +1,7 @@
 ### Coding
 
 * [General](//github.com/ckeditor/v5-protos/wiki/Coding)
-* [Development-Repository](//github.com/ckeditor/v5-protos/wiki/Development-Repository)
-
+* [Development Repository](//github.com/ckeditor/v5-protos/wiki/Development-Repository)
 * [Versioning](//github.com/ckeditor/v5-protos/wiki/Versioning)
 * [Code Style](//github.com/ckeditor/v5-protos/wiki/Code-Style)
 * [File Names](//github.com/ckeditor/v5-protos/wiki/File-Names)
