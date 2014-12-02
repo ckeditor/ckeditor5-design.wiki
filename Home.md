@@ -1,7 +1,8 @@
 ### Coding
 
 * [General](./Coding)
-* [Development Repository](./Development-Repository)
+* [Repositories](./Repositories)
+ * [Development Repository](./Development-Repository)
 * [Versioning](./Versioning)
 * [Code Style](./Code-Style)
 * [File Names](./File-Names)
