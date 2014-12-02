@@ -6,6 +6,7 @@
 * [Versioning](./Versioning)
 * [Code Style](./Code-Style)
 * [File Names](./File-Names)
+* [Files and Directories](./Files-and-Directories)
 * [Grunt](./Grunt)
 
 ### Design
