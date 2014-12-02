@@ -1,14 +1,14 @@
 ### Coding
 
-* [General](../Coding)
-* [Development Repository](../Development-Repository)
-* [Versioning](../Versioning)
-* [Code Style](../Code-Style)
-* [File Names](../File-Names)
-* [Grunt](../Grunt)
+* [General](./Coding)
+* [Development Repository](./Development-Repository)
+* [Versioning](./Versioning)
+* [Code Style](./Code-Style)
+* [File Names](./File-Names)
+* [Grunt](./Grunt)
 
 ### Design
 
-* [Modularity and Namespacing](../Modularity-and-Namespacing)
- * [AMD](../AMD)
-* [MVC](../MVC)
+* [Modularity and Namespacing](./Modularity-and-Namespacing)
+ * [AMD](./AMD)
+* [MVC](./MVC)
