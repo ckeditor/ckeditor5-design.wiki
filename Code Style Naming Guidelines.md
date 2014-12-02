@@ -1,5 +1,4 @@
-Other than standard naming convention syntax, there are guidelines that should be followed when deciding for names.
-
+Other than the [standard naming convention syntax](./Code-Style#naming), there are guidelines that should be followed when deciding for names.
 
 ### Private Properties and Methods
 
