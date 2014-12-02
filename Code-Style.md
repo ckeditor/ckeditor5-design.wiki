@@ -155,7 +155,7 @@ The following must be the **first line in every JavaScript file**, after header 
 
 ### Naming
 
-The following are lexical rules for naming. Check [Naming Guidelines](../Code-Style-Naming-Guidelines) for further details on conventions.
+The following are lexical rules for naming. Check [Naming Guidelines](./Code-Style-Naming-Guidelines) for further details on conventions.
 
 Variable, functions, namespaces, parameters and all undocumented cases must be named in [lowerCamelCase](http://en.wikipedia.org/wiki/CamelCase):
 
