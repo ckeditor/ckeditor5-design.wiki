@@ -1,10 +1,10 @@
 ### Coding
 
 * [General](./Coding)
+* [Code Style](./Code-Style)
+* [Versioning](./Versioning)
 * [Repositories](./Repositories)
  * [Development Repository](./Development-Repository)
-* [Versioning](./Versioning)
-* [Code Style](./Code-Style)
 * [Files and Directories](./Files-and-Directories)
   * [File Naming](./File-Names)
 * [Grunt](./Grunt)
