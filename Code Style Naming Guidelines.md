@@ -4,7 +4,7 @@ Other than the [standard naming convention syntax](./Code-Style#naming), there a
 
 Private properties and methods are **prefixed with underscore**:
 
-```
+```javascript
   CKE._counter;
   something._doInternalTask();
 ```
@@ -13,7 +13,7 @@ Private properties and methods are **prefixed with underscore**:
 
 Methods and functions are **almost always** verbs/actions:
 
-```
+```javascript
 // Good
 execute();
 this.getNextNumber()
@@ -25,7 +25,7 @@ this.status();
 
 The exception for the above are get/set methods, that are used very often, where the first parameter is the thing to get/set and the second is the optional value (set with it and get without):
 
-```
+```javascript
 this.data( 'name' );  // get
 this.data( 'name', 'John' );  // set
 
@@ -37,7 +37,7 @@ this.attr( 'title', 'Flying plane' );  // set
 
 Properties and variables are **almost always** nouns:
 
-```
+```javascript
 var editor;
 this.name;
 this.editable;
@@ -45,7 +45,7 @@ this.editable;
 
 **Boolean properties and variables** are **always** prefixed by an auxiliary verb:
 
-```
+```javascript
 this.isDirty;
 this.hasChildren;
 this.canObserve;
@@ -54,7 +54,7 @@ this.mustRefresh;
 
 **Properties that require computation** **can** use getters/setters and are named as nouns instead of having them as getXXX() and setXXX() methods when they are programmatically and conceptually simple:
 
-```
+```javascript
 // Good
 this.status;
 editor.setEditable();
@@ -69,6 +69,6 @@ editor.editable = x; // setter
 
 **Commonly accepted short versions** for long names are fine:
 
-```
+```javascript
  var attrs, doc, el;
 ```
