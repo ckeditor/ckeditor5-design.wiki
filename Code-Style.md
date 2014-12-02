@@ -9,7 +9,8 @@ Status: **Working Draft** ([#5](//github.com/ckeditor/v5-protos/issues/5))
 [Strict Mode](#strict-mode)<br>
 [Naming](#naming)<br>
 [Strings](#strings)<br>
-[Comments](#comments)
+[Comments](#comments)<br>
+[Privates](#privates)
 
 ***
 
@@ -262,3 +263,30 @@ foo();
 // Do this otherwise because of an IE bug. (#123)
 foo();
 ```
+
+***
+
+### Privates
+
+Private properties and methods publicly exposed in the API are welcome. This makes it possible to write tests for such parts of the code.
+
+Privates must be **prefixed with underscore** and **documented as `@private`**. For example:
+
+```js
+/**
+ * Description of the private property.
+ * @property {Boolean}
+ * @private
+ */
+this._privateProperty = true;
+
+/**
+ * Description of the private method.
+ * @private
+ */
+_myPrivateMethod: function() {
+	...
+}
+```
+
+Privates should be used by local code only and are not guaranteed for backwards compatibility or to even exist on future versions. Therefore cross-code usage is not recommended.
