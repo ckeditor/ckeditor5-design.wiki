@@ -1,7 +1,3 @@
-Status: **Working Draft** ([#1](https://github.com/ckeditor/v5-protos/issues/1))
-
-***
-
 ## Semantic Versioning
 
 Generally speaking, our version numbering approach follows the [Semantic Versioning](http://semver.org/) specifications (SemVer).
@@ -24,7 +20,7 @@ All sub-projects that support the development of [CKEditor 5 components](./Devel
 
 Releases of CKEditor 5 are basically builds made out of several components, each one having its own version number. Therefore the CKEditor core team, which is responsible for periodic releases, apply a dedicated version number to each release, all of them start with the "5" major release number.
 
-We still want to give some semantic value to release numbers, even if we're forcing the first part of them to be static. Additionally, we want to enable end-developers to use package namers, like Bower, to manage CKEditor on their environments. Therefore, release numbers follow a SemVer-like scheme.
+We still want to give some semantic value to release numbers, even if we're forcing the first part of them to be static. Additionally, we want to enable end-developers to use package managers, like Bower, to have CKEditor on their environments. Therefore, release numbers follow a SemVer-like scheme.
 
 Using the SemVer terminology, CKEditor 5 release versions follow this scheme:
 
