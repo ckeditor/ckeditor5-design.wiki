@@ -1,0 +1,75 @@
+Other than standard naming convention syntax, there are guidelines that should be followed when deciding for names.
+
+
+### Private Properties and Methods
+
+Private properties and methods are **prefixed with underscore**:
+
+```
+  CKE._counter;
+  something._doInternalTask();
+```
+  
+### Methods and Functions
+
+Methods and functions are **almost always** verbs/actions:
+
+```
+// Good
+execute();
+this.getNextNumber()
+
+// Bad
+this.editable();
+this.status();
+```
+
+The exception for the above are get/set methods, that are used very often, where the first parameter is the thing to get/set and the second is the optional value (set with it and get without):
+
+```
+this.data( 'name' );  // get
+this.data( 'name', 'John' );  // set
+
+this.attr( 'title' );  // get
+this.attr( 'title', 'Flying plane' );  // set
+```
+
+### Properties and Variables
+
+Properties and variables are **almost always** nouns:
+
+```
+var editor;
+this.name;
+this.editable;
+```
+
+**Boolean properties and variables** are **always** prefixed by an auxiliary verb:
+
+```
+this.isDirty;
+this.hasChildren;
+this.canObserve;
+this.mustRefresh;
+```
+
+**Properties that require computation** **can** use getters/setters and are named as nouns instead of having them as getXXX() and setXXX() methods when they are programmatically and conceptually simple:
+
+```
+// Good
+this.status;
+editor.setEditable();
+editor.editable;  // readonly
+
+// Bad
+this.getStatus();
+this.setStatus( 1 );
+editor.editable = x; // setter
+```
+### General
+
+**Commonly accepted short versions** for long names are fine:
+
+```
+ var attrs, doc, el;
+```
