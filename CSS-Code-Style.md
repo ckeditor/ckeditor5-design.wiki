@@ -1,0 +1,1 @@
+Just like the [JavaScript Code Style guidelines](https://github.com/ckeditor/ckeditor5-design/wiki/Code-Style), we should have something for CSS.
