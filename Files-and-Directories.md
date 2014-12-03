@@ -1,1 +1,1 @@
-All CKEditor 5 project adopt the [CKEditor Boilerplate](https://github.com/ckeditor/ckeditor-boilerplate) project. Their directory structure mostly resemble the boilerplate structure.
+All CKEditor 5 projects adopt the [CKEditor Boilerplate](https://github.com/ckeditor/ckeditor-boilerplate) project. Their directory structure mostly resembles the boilerplate structure.
