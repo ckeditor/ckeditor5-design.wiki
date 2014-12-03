@@ -3,7 +3,7 @@ File and directory names must follow a standard that make their syntax easy to p
  * All lower-cased.
  * Only alphanumeric characters are accepted.
  * Words are separated by dashes (`-`). Code entities are considered single words, so the `DataProcessor` class is defined in the `dataprocessor.js` file.
- * HTML files have ".html" extension.
+ * HTML files have the `.html` extension.
 
 ## Examples
 
@@ -16,7 +16,7 @@ File and directory names must follow a standard that make their syntax easy to p
  
 ## Standard Files
  
-Widely used standard files don't obey to the above rules:
+Widely used standard files do not obey the above rules:
  * `README.md`, `LICENSE.md`, `CONTRIBUTING.md`, `CHANGES.md`
  * `.gitignore` and all standard "dot-files".
  * `gruntfile.js`
