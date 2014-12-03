@@ -1,25 +1,25 @@
-This page describes the main Git repositories in use for the CKEditor 5 development.
+This page describes main Git repositories in use for the CKEditor 5 development.
 
 ## [ckeditor5](https://github.com/ckeditor/ckeditor5)
 
-This is the main repository. It centralizes the whole CKEditor 5 development resources, including:
+This is the main repository. It centralizes all CKEditor 5 development resources, including:
 
  * Development samples files.
  * Documentation.
  * Development tools.
  * Builder.
- * Setup to have all development repos put together with `npm install`.
+ * Setup to have all development repositories put together with `npm install`.
 
-It is the repo used by the core team for everyday development.
+It is the repository used by the core team for everyday development.
 
 Additionally, the GitHub pages of this repository will be used as the community hub for the following:
 
- * **Issues tracking**: all issues targeting CKEditor 5 official distributions.
- * **Developer documentation**: documentation for those interested on contributing to the CKEditor 5 project.
+ * **Issues tracking**: All issues targeting CKEditor 5 official distributions.
+ * **Developer documentation**: Documentation for those interested in contributing to the CKEditor 5 project.
 
 ## [ckeditor5-design](https://github.com/ckeditor/ckeditor5-design)
 
-The CKEditor 5 prototyping and design playground
+The CKEditor 5 prototyping and design playground.
 
 ## [ckeditor5-core](https://github.com/ckeditor/ckeditor5-core)
 
