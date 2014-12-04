@@ -1,8 +1,8 @@
-Other than the [standard naming convention syntax](./Code-Style#naming), there are guidelines that should be followed when deciding for names.
+Other than the [standard naming convention syntax](./Code-Style#naming), there are guidelines that should be followed when choosing names.
 
 ### Private Properties and Methods
 
-Private properties and methods are **prefixed with underscore**:
+Private properties and methods are **prefixed with an underscore**:
 
 ```javascript
   CKE._counter;
@@ -23,7 +23,7 @@ this.editable();
 this.status();
 ```
 
-The exception for the above are get/set methods, that are used very often, where the first parameter is the thing to get/set and the second is the optional value (set with it and get without):
+The exception for the above are get/set methods that are used very often, where the first parameter is the thing to get/set and the second is the optional value (set with it and get without):
 
 ```javascript
 this.data( 'name' );  // get
@@ -52,7 +52,7 @@ this.canObserve;
 this.mustRefresh;
 ```
 
-**Properties that require computation** **can** use getters/setters and are named as nouns instead of having them as getXXX() and setXXX() methods when they are programmatically and conceptually simple:
+**Properties that require computation** **can** use getters/setters and are named as nouns instead of having them as `getXXX()` and `setXXX()` methods when they are programmatically and conceptually simple:
 
 ```javascript
 // Good
