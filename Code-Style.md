@@ -241,6 +241,7 @@ var html =
 ```javascript
 /**
  * Documentation for the following method.
+ *
  * @returns {Object} Something.
  */
 someMethod: function() {
@@ -277,13 +278,15 @@ Privates must be **prefixed with underscore** and **documented as `@private`**. 
 ```js
 /**
  * Description of the private property.
- * @property {Boolean}
+ *
  * @private
+ * @property {Boolean}
  */
 this._privateProperty = true;
 
 /**
  * Description of the private method.
+ *
  * @private
  */
 _myPrivateMethod: function() {
