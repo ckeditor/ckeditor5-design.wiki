@@ -67,7 +67,7 @@ editor.editable = x; // setter
 ```
 ### General
 
-**Commonly accepted short versions** for long names are fine:
+For variables and parameters, **commonly accepted short versions** for long names are fine:
 
 ```javascript
  var attrs, doc, el;
