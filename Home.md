@@ -11,6 +11,7 @@
 
 ### Design
 
+* [Introduction](./Introduction)
 * [Modularity and Namespacing](./Modularity-and-Namespacing)
  * [AMD](./AMD)
 * [MVC](./MVC)
