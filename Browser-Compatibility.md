@@ -1,0 +1,60 @@
+**(tl;dr) Targeting major browsers on their latest version and major mobile OSs with their stock browser. Different solutions may be proposed depending on a combination of features on devices.**
+
+## Desktop Browsers
+
+CKEditor 5 is a strong step forward to the future and this is to be reflected in our position regarding browsers compatibility. Considering that cutting-edge technology is to be used in the editor code, only browsers that actively promote the newest web standards will be taken in consideration, at least at the first stage.
+
+Therefore the following is the target browser compatibility for desktop OSs:
+
+ * **Chrome** - latest version on Windows, Mac and Linux.
+ * **Safari** - latest version on Mac.
+ * **Firefox** - latest version on Windows, Mac and Linux.
+ * **IE** - Latest version on Windows.
+
+The above browsers are to be compatible in their “standards” rendering mode.
+
+### About IE
+
+There are doubts regarding how we gonna support IE in the future. Right now we’re targeting IE11, but once IE12 will be released we’ll review our position to understand if the last two major versions of IE need to be considered.
+
+At the design phase of CKEditor 5, we’re not taking in consideration older versions of IE, not even IE in quirks mode or in compatibility view. By the time CKEditor 5 will be released we’ll verify the current general status of the browsers market share and wait for feedback from our community. Based on this we’ll decide whether any further compatibility effort will make sense.
+
+## Mobile Devices
+
+Mobile devices, or actually their OSs/browsers, are not as mature as desktop solutions when it comes to web editing. Additionally, there is a huge combination of device types, sizes, OSs and browsers that could be taken in consideration. Therefore, as this environment is passing through a fast transformation and evolution, we’re simplifying our targeted support for the following:
+
+ * **Latest iOS** with its stock browser (Safari)
+ * **Latest Android** with its stock browser (currently, Chrome)
+ * **Latest Windows** on Microsoft Surface with its stock browser (IE)
+
+For iOS and Android, at least two variations of devices will be taken in consideration: tablets and smartphones.
+
+## Device Detection
+
+The goal of device detection is being possible to provide dedicated solutions for the following:
+
+ * Different UI solutions, based on the available screen size.
+ * Different UX solutions for input and control, based on the use of a mouse/keyboard or finger-touch.
+ 
+Both above aspects, either independently or combined, will drive the UI/UX decisions and solutions in CKEditor 5, making it possible to categorize devices in as the following:
+
+ * Desktop Device
+ * Large Mobile (e.g. tablet)
+ * Small Mobile (e.g. smartphone)
+
+## Test Environments Summary
+
+There are several browser and devices combinations that are not taken in consideration by our official compatibility. The main idea about official compliance though is guiding the CKEditor team on which environments should participate on the everyday coding workflow and on pre-release testing phases.
+
+The following is the current summary of environments to get tested:
+
+ * Desktop:
+   * **Chrome** on **Windows** or **Linux** or **Mac**
+   * **Firefox** on **Windows** or **Linux** or **Mac**
+   * **Safari** on **Mac**
+   * **IE** on **Windows** (any)
+ * Mobile:
+   * **Chrome** on **Android** (any)
+   * **Safari** on **iOS** (latest)
+
+For all browsers, we’ll be using their very last non-beta versions.
