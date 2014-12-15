@@ -13,6 +13,7 @@
 
 * [Introduction](./Introduction)
 * [Architecture Overview](./Architecture-Overview)
+ * [Implementations](./Implementations)
 * [Browser Compatibility](./Browser-Compatibility)
 * [Modularity and Namespacing](./Modularity-and-Namespacing)
  * [AMD](./AMD)
