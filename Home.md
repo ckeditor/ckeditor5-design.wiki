@@ -12,6 +12,7 @@
 ### Design
 
 * [Introduction](./Introduction)
+* [Architecture Overview](./Architecture-Overview)
 * [Browser Compatibility](./Browser-Compatibility)
 * [Modularity and Namespacing](./Modularity-and-Namespacing)
  * [AMD](./AMD)
