@@ -12,6 +12,7 @@
 ### Design
 
 * [Introduction](./Introduction)
+* [Browser Compatibility](./Browser-Compatibility)
 * [Modularity and Namespacing](./Modularity-and-Namespacing)
  * [AMD](./AMD)
 * [MVC](./MVC)
