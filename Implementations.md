@@ -1,3 +1,5 @@
+**Working Draft**
+
 Implementations represent the final product of the whole CKEditor project. They make use of the building blocks of CKEditor (CKEditor Library, UI and plugins), bringing to light the editing solutions to be used by developers inside their applications.
 
 The following are implementations that we should take in consideration during the design of CKEditor 5:
