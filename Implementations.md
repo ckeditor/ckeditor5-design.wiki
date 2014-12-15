@@ -2,11 +2,11 @@ Implementations represent the final product of the whole CKEditor project. They 
 
 The following are implementations that we should take in consideration during the design of CKEditor 5:
 
- * [Classic Editor](#)
- * [Inline Editor](#)
- * [Single Line Editor](#)
- * [Textfield-Like](#)
- * [CKEditor for Mobile](#)
+ * [Classic Editor](#classic-editor-iframed)
+ * [Inline Editor](#inline-editor)
+ * [Single Line Editor](#single-line-editor-field-like)
+ * [Textfield-Like](#textfield-like-toolbar-less)
+ * [CKEditor for Mobile](#ckeditor-for-mobile)
 
 It may happen that some of them will not be fully developed, but still prototypes should be available so we can prove that the API and the overall CKEditor 5 implementation can satisfy their needs.
 
