@@ -11,9 +11,9 @@ We prefer lowerCamelCase, like `resize.minHeight`, but end users will be able to
 Configuration are set to editor instances in the moment of their creation:
 
 ```js
-var editor = CKEDITOR.create( '#body’, {
-        creator: 'inline’,
-        language: 'pl’,
+var editor = CKEDITOR.create( '#body', {
+        creator: 'inline',
+        language: 'pl',
         resize: {
             minHeight: 300,
             maxHeight: 800
@@ -36,8 +36,8 @@ var creator = editor.config.get( 'creator’ ),
 It is also possible to use the `Config` class to work on subsets of the configuration:
 
 ```js
-var resize = new Config( editor.config.get( 'resize’ ) ),
-    maxHeight = resize.get( 'maxHeight’ );
+var resize = new Config( editor.config.get( 'resize' ) ),
+    maxHeight = resize.get( 'maxHeight' );
 ```
 
 ## Setting Configuration Defaults Globally
@@ -45,8 +45,8 @@ var resize = new Config( editor.config.get( 'resize’ ) ),
 It is possible to set default value of configurations that will impact on newly created editor instances by manipulating the `CKEDITOR.config` object:
 
 ```js
-CKEDITOR.config.set( 'language’, 'pl’ )
-CKEDITOR.config.set( 'resize.minHeight’, 400 );
+CKEDITOR.config.set( 'language', 'pl' )
+CKEDITOR.config.set( 'resize.minHeight', 400 );
 ```
 ## Defining Configurations
 
@@ -55,7 +55,7 @@ Developers bringing features to CKEditor, usually through plugins, should "defin
 To define configuration, simply call `config.define()`. For example:
 
 ```js
-CKEDITOR.config.define( 'language’, 'en’ );
+CKEDITOR.config.define( 'language', 'en' );
 
 editor.config.define( {
     resize: {
