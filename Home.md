@@ -8,6 +8,7 @@
 * [Files and Directories](./Files-and-Directories)
   * [File Naming](./File-Names)
 * [Grunt](./Grunt)
+* [Testing](./Testing)
 
 ### Design
 
