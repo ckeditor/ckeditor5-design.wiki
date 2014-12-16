@@ -28,9 +28,9 @@ After creation, it is not possible to set configurations in the editor. Although
 To retrieve a configuration value, call `editor.config.get()`:
 
 ```js
-var creator = editor.config.get( 'creator’ ),
-    lang = editor.config.get( 'language’ ),
-    minHeight = editor.config.get( 'resize.minHeight’ );
+var creator = editor.config.get( 'creator' ),
+    lang = editor.config.get( 'language' ),
+    minHeight = editor.config.get( 'resize.minHeight' );
 ```
 
 It is also possible to use the `Config` class to work on subsets of the configuration:
