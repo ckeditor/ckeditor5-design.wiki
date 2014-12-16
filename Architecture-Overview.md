@@ -1,4 +1,4 @@
-Unlike version 4, CKEditor 5 will not any more be made of a single codebase. It’ll be split in several separate projects, each one fulfilling a different scope:
+Unlike version 4, CKEditor 5 will not be made of a single codebase anymore. It’ll be split into several separate projects, each one fulfilling a different scope:
 
  * **CKEditor Library**: the heart of the project. A generic library for editing.
  * **CKEditor UI Library**: a reusable set of UI elements targeted to editing solutions.
@@ -7,7 +7,7 @@ Unlike version 4, CKEditor 5 will not any more be made of a single codebase. It�
 
 ## The CKEditor Library
 
-The CKEditor library is a general use API designed for building editing solutions inside browsers. It contains all the necessary tools to create a stable and full featured editing experience.
+The CKEditor library is a general use API designed for building editing solutions inside browsers. It contains all the tools needed to create a stable and full-featured editing experience.
 
 The library is made of the following main building blocks:
 
@@ -17,46 +17,46 @@ The library is made of the following main building blocks:
  * **Tools**: generic API tools.
  * **Bindings**: integration with external code and everything about gluing things together into editing implementations.
 
-**Important note**: while being a generic purpose solution, the CKEditor Library is designed and optimized for CKEditor implementations, so third-party requirements may not be taken in consideration.
+**Important note**: While being a generic solution, the CKEditor Library is designed and optimized for CKEditor implementations, so third-party requirements may not be taken into consideration.
 
 ## The CKEditor UI Library
 
 **(tl;dr) The default UI library used by CKEditor, which can be replaced by third-party libraries.**
 
-CKEditor 5 will introduce a UI abstraction level that will permit to have different UI libraries attached to the same editing solution. For instance, if an editor based on jQuery UI is to be designed, it should be possible to take existing editing implementations and replace their existing UI components with jQuery UI elements.
+CKEditor 5 will introduce a UI abstraction level that will permit to have different UI libraries attached to the same editing solution. For instance, if an editor based on jQuery UI is to be designed, it should be possible to take the existing editing implementations and replace their existing UI components with jQuery UI elements.
 
-While this flexibility is awesome, still a non-third-party solution needs to take place, to avoid dependencies on specific projects. Therefore, the CKEditor UI Library will be introduced, including the default UI used by CKEditor.
+While this flexibility is awesome, still a non-third-party solution needs to be in place, to avoid dependencies on specific projects. Therefore, the CKEditor UI Library will be introduced, including the default UI used by CKEditor.
 
-While a general purpose library, the CKEditor UI Library will be, in any case, optimized exclusively for the CKEditor needs. Therefore, even if it could be used by other projects, there is little chance that we’ll bring features and enhancements to it, if such features will have no use for the CKEditor project purposes.
+While CKEditor will be a general purpose library, the CKEditor UI Library will be, in any case, optimized exclusively for the CKEditor needs. Therefore, even if it could be used by other projects, there is little chance that we’ll bring features and enhancements to it, if such features will have no use for the CKEditor project purposes.
 
 Examples of UI elements available in the CKEditor UI Library:
 
  * Toolbar
  * Button
- * Combo
+ * Drop-down list
  * Menu
- * Menu Button
- * Dialog
- * Dialog Fields
+ * Menu button
+ * Dialog window
+ * Dialog window fields
  * etc.
 
-The main editor structure styling should be part of the library as well.
+The main editor structure styling should be a part of the library as well.
 
 ### Mobile
 
-There is a good chance that the CKEditor UI Library will have its mobile variation, which will include UI elements dedicated to mobile interfaces. This aspect will be better understood as soon as we conclude the design of CKEditor for Mobile.
+There is a good chance that the CKEditor UI Library will have its mobile variant which will include UI elements dedicated to mobile interfaces. This aspect will be better understood as soon as we conclude the design of CKEditor for Mobile.
 
 ### Skins
 
-When it comes to skins, it is quite dependent on the UI library in use. Therefore, the whole concept of skins will be delivered by the UI library itself, which will define if and how skins can be managed.
+When it comes to skins, it is quite dependent on the UI library in use. Therefore, the entire concept of skins will be delivered by the UI library itself, which will define if and how skins can be managed.
 
 ## Plugins
 
-**(tl;dr) Plugins have the role of bringing features. At a first stage we may expect features dedicated to create good quality web contents.**
+**(tl;dr) Plugins have the role of bringing features. In the first stage we may expect features dedicated to create good quality web content.**
 
-While we are in any case performing a strong review in terms of architecture and design of the project, plugins will keep the conceptual role they have with CKEditor 4: to bring features to CKEditor. In fact, the CKEditor Library alone has little use without plugins (and the other building blocks of CKEditor, ofc).
+While we are in any case performing a significant review in terms of architecture and design of the project, plugins will keep the conceptual role they have in CKEditor 4: to bring features to CKEditor. In fact, the CKEditor Library alone has little use without plugins (and other building blocks of CKEditor, of course).
 
-Unlike we did when creating version 4, this time we’ll not port all available plugins to CKEditor 5. Especially in the way we did it, without touching their code too much, mostly as is. Instead, we’ll analyse what features to port and review them from scratch, especially in design terms.
+Unlike we did when creating version 4, this time we’ll not port all available plugins to CKEditor 5. Especially in the way we did it, without touching their code too much, leaving it mostly "as is". Instead, we’ll analyse which features to port and review them from scratch, especially in terms of design.
 
 This means that we may have some features simplified, ported partially or even not ported at all.
 
@@ -64,16 +64,17 @@ This means that we may have some features simplified, ported partially or even n
 
 The list of features to be ported to CKEditor 5 is still to be defined. We’ll definitely be focused on the most wanted features and on those that can enhance the quality of content created. We can also expect new features to come.
 
-In fact quality of content is key here and we must keep in mind that CKEditor has an important role. We must support the effort made out there to create good content for the web and the future. This may be difficult in some situations, because many times people simply don’t have enough knowledge about content management and pretend to have things in a different way.
+In fact quality of content is the key here and we must keep in mind that CKEditor has an important role. We must support the effort made out there to create good content for the Web and the future. This may be difficult in some situations, because many times people simply don’t have enough knowledge about content management and pretend to have things in a different way.
 
-It is way too easy to bring features that are attractive to the eyes of end users, but are very bad for the quality of the content. For example, features that are dedicated to text formatting, like margins, borders, colors, fonts, alignments, etc. Those are the kinds of features that should be avoided and therefore they’ll not be our priority, at least at a first stage.
+It is way too easy to introduce features that are attractive to the eyes of end users, but very bad for the quality of the content. For example, features that are dedicated to text formatting, like margins, borders, colors, fonts, alignments, etc. Those are the kinds of features that should be avoided and therefore they’ll not be our priority, at least in the first stage.
 
-In any case, let’s also keep in mind that still good part of our users want to have formatting features (no matter what). Additionally, CKEditor can be built to be a “word processor”, where no web content rules apply. Therefore it is not out of question the possibility of having quality formatting features also made available.
+In any case, let’s also keep in mind that still a good part of our users want to have formatting features (no matter what). Additionally, CKEditor can be built to be a “word processor”, where no web content rules apply. Therefore the possibility of having quality formatting features also made available is not out of question.
+
 ## Implementations
 
-**(tl;dr) Implementations are the final products delivered to end-developers. We should expect the current classic and inline editors to be available, added by new solutions. There must be cross-compatibility for data produced with different implementations on the same configurations/systems.**
+**(tl;dr) Implementations are the final products delivered to end-developers. We should expect current classic and inline editors to be available, along with new solutions. There must be cross-compatibility for data produced with different implementations on the same configurations/systems.**
 
-Implementations represent the final product of the whole CKEditor project. They make use of the previously described building blocks (CKEditor Library, UI and plugins), bringing to light the editing solutions to be used by developers inside their applications.
+Implementations represent the final product of the entire CKEditor project. They make use of the previously described building blocks (CKEditor Library, UI and plugins), bringing to light the editing solutions to be used by developers inside their applications.
 
 The following are some sample implementation solutions:
 
@@ -88,12 +89,12 @@ The following are some sample implementation solutions:
 
 ### Cross-Implementation Compatibility
 
-There are situations when the same application may make use of more than one implementation of CKEditor. For example, it may use the classic editor for desktop and the mobile editor for mobiles, both accessing the same contents base, which includes cross-editing of the same content on different devices (and therefore, different editor implementations).
+There are situations when the same application may make use of more than one implementation of CKEditor. For example, it may use the classic editor for desktop and the mobile editor for mobiles, both accessing the same content base, which includes cross-editing of the same content on different devices (and therefore, different editor implementations).
 
-Because of the above, there must be attention to the following aspects when designing implementations:
+Because of the above, special attention must be paid to the following aspects when designing editor implementations:
 
- * **Configuration**: whenever possible, configurations should be active for different implementations, each one behaving in the most appropriate way for it’s goal.
+ * **Configuration**: Whenever possible, configurations should be active for different implementations, each one behaving in the most appropriate way for its goal.
  
- * **Features**: whenever possible, features should be available cross-implementation. It’s acceptable though to have features that are not enabled in some cases.
+ * **Features**: Whenever possible, features should be available cross-implementation. It’s acceptable though to have features that are not enabled in some cases.
  
- * **Data**: even if features are disabled, data produced with different implementation sharing the same configurations should be preserved and remain untouched. In other words, if one just load the same data in different implementations, no data-loss is noticed. It is ok to have part of the data not editable in an implementation that is not able to edit such part.
+ * **Data**: Even if features are disabled, data produced with a different implementation sharing the same configuration should be preserved and remain untouched. In other words, if one just loads the same data in different implementations, no data loss is noticed. It is OK to have a part of the data not editable in an implementation that is not able to edit such part.
