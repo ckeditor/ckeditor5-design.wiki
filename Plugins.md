@@ -10,7 +10,7 @@ npm install --save ckeditor5-plugin-<plugin name>
 
 The `--save` option will instruct npm to include the plugin inside the `dependencies` block of the `package.json` file. This is important if you are planning to include the plugin inside editor builds.
 
-An additional way to include plugins is by simply add a `<script>` tag to your page, pointing to the main plugin module file. This requires additional configuration though (see The Plugin Path below).
+An additional way to include plugins is by simply adding a `<script>` tag to your page, pointing to the main plugin module file. This requires additional configuration though (see The Plugin Path below).
 
 ## Plugin Development
 
@@ -107,7 +107,7 @@ By using the AMD features, it is possible to expose plugin features though metho
 
 ```js
 CKEDITOR.define( 'plugin!example', [ 'plugin' ], function( Plugin ) {
-    var plugin = Plugin.extend( {
+    var ExamplePlugin = Plugin.extend( {
         init: function() {
             ...
         },
@@ -120,11 +120,11 @@ CKEDITOR.define( 'plugin!example', [ 'plugin' ], function( Plugin ) {
     } );
     
     // Exposes a feature as a static method.
-    plugin.someStaticMethod = function() {
+    ExamplePlugin.someStaticMethod = function() {
         ...
     };
     
-    return plugin;
+    return ExamplePlugin;
 } );
 ```
 
