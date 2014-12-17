@@ -2,34 +2,34 @@ While the CKEditor 5 Framework (core) brings the basic infrastructure to create 
 
 ## Installing Plugins
 
-CKEditor 5 plugins are available through [npm](https://www.npmjs.org). To install them into a clone of the [ckeditor5](https://github.com/ckeditor/ckeditor5) repository, simply execute the following in the command line:
+CKEditor 5 plugins are available through [npm](https://www.npmjs.org). To install them into a clone of the [ckeditor5](https://github.com/ckeditor/ckeditor5) repository, execute the following in the command line:
 
 ```bash
 npm install --save ckeditor5-plugin-<plugin name>
 ```
 
-The `--save` option will instruct npm to include the plugin inside the `dependencies` block of the `package.json` file. This is important if you are planning to include the plugin inside editor builds.
+The `--save` option will instruct `npm` to include the plugin inside the `dependencies` block of the `package.json` file. This is important if you are planning to include the plugin inside editor builds.
 
 An additional way to include plugins is by simply adding a `<script>` tag to your page, pointing to the main plugin module file. This requires additional configuration though (see The Plugin Path below).
 
 ## Plugin Development
 
-Each plugin should be coded into a dedicated environment, ideally using Git and GitHub.
+Each plugin should be coded in a dedicated environment, ideally using Git and GitHub.
 
 To unify all different plugin projects and to make the build process simpler, the following conventions should be adopted.
 
-### Folder structure
+### Folder Structure
 
 The plugin project should be based on the [CKEditor Boilerplate](https://github.com/ckeditor/ckeditor-boilerplate) repository. This raises the overall quality of the code by giving a standard format to it.
 
 Additionally:
 
- * **src/** - contains all files required by the plugin, including resources. Except for the main script file and its AMD dependencies, everything available here will be copied to the `build/plugins/<plugin name>/` directory during the build process.
- * **src/&lt;plugin name&gt;.js** - the main plugin module.
- * **tests/** - plugin specific tests.
- * **package.json** - other than common meta information, it contains the plugin's full name, its version and dependencies (usually pointing to other plugins). The builder may use this file in the future.
+ * **src/** - Contains all files required by the plugin, including resources. Except for the main script file and its AMD dependencies, everything available here will be copied to the `build/plugins/<plugin name>/` directory during the build process.
+ * **src/&lt;plugin name&gt;.js** - The main plugin module.
+ * **tests/** - Plugin-specific tests.
+ * **package.json** - Other than common meta information, it contains the plugin's full name, its version and dependencies (usually pointing to other plugins). The builder may use this file in the future.
  
-### Naming convention
+### Naming Convention
 
 Plugins should use the following naming convention:
 
@@ -67,9 +67,9 @@ CKEDITOR.define( 'plugin!example', [ 'plugin' ], function( Plugin ) {
 } );
 ```
 
-### The Plugin Path (this.path)
+### The Plugin Path (`this.path`)
 
-The `path` property is injected into the plugin instance while initializing it. By default, the injected value will be created by the `CKEDITOR.getPluginPath()` function. This will return the proper path depending on the environment:
+The `path` property is injected into the plugin instance during its initialization. By default, the injected value will be created by the `CKEDITOR.getPluginPath()` function. This will return the proper path depending on the environment:
 
  * **dev**: `basePath` + `../node_modules/ckeditor5-plugin-<name>/src/`
  * **build**: `basePath` + `plugins/<name>/`
@@ -86,9 +86,9 @@ CKEDITOR.create( '#editor', {
 
 ### Dependencies
 
-Plugin dependencies may happen. To specify this, two things are necessary (for example plugin A depends on B):
+Plugin dependencies may exist. To specify this, two things are necessary (for example plugin `A` depends on `B`):
 
- 1. Include the dependency into package.json: `npm install --save ckeditor5-plugin-b`.
+ 1. Include the dependency in `package.json`: `npm install --save ckeditor5-plugin-b`.
  2. Include the dependency in the `CKEDITOR.define` call of the plugin module:
 
 ```js
@@ -103,7 +103,7 @@ CKEDITOR.define( 'plugin!a', [ 'mvc/plugin', 'plugin!b' ], function( Plugin ) {
 
 ### Exposing Plugin Methods
 
-By using the AMD features, it is possible to expose plugin features though methods in two ways, as shown in the following example:
+By using AMD features, it is possible to expose plugin features though methods in two ways, as shown in the following example:
 
 ```js
 CKEDITOR.define( 'plugin!example', [ 'plugin' ], function( Plugin ) {
@@ -146,7 +146,7 @@ CKEDITOR.define( 'plugin!otherplugin', [ 'plugin', 'plugin!example' ], function(
 } );
 ```
 
-## Plugins Initialization
+## Plugin Initialization
 
 Each editor may have a different set of plugins enabled. This is defined through its configuration:
 
@@ -157,13 +157,13 @@ CKE.create( '#editor', {
 ```
 Each plugin module returns a class which is then instantiated for each editor using it. Following that, the `init()` method of the plugin instance is called.
 
-CKEditor guarantees that plugins are initialized in their dependency order. In the above example, let's suppose that A depends on X (not in the configuration) and B depends on C. In such case, the plugins will be initialized in this order: X, A, C, B, D, E.
+CKEditor guarantees that plugins are initialized in their dependency order. In the above example, let's suppose that `A` depends on `X` (not in the configuration) and `B` depends on `C`. In such case, the plugins will be initialized in this order: `X`, `A`, `C`, `B`, `D`, `E`.
 
 ### Asynchronous Initialization
 
-**TODO: The information in this session is outdated. Asynchronous initialization will be done with promises.**
+**TODO: The information in this section is outdated. Asynchronous initialization will be done with promises.**
 
-If a plugin initialization is asynchronous, it is enough to include the `done` parameter to the `init()` method, so the editor gets notified about it. For example:
+If plugin initialization is asynchronous, it is enough to include the `done` parameter in the `init()` method, so the editor gets notified about it. For example:
 
 ```js
 Plugin.extend( {
@@ -176,4 +176,4 @@ Plugin.extend( {
 } );
 ```
 
-**Warning**: If you don't want to initialize a plugin asynchronously, then do not specify the done parameter.
+**Warning**: If you don't want to initialize a plugin asynchronously, do not specify the `done` parameter.
