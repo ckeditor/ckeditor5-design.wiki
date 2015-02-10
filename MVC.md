@@ -1,13 +1,5 @@
 The CKEditor 5 architecture will be based on the MVC model. This will bring a huge impact in terms of code reorganization, but it is a necessary move to make it more manageable, testable, stable and extensible.
 
-## The “Model”
-
-We had troubles earlier to defined what is the Model in CKEditor. That’s because we automatically translate it to “data” when thinking about it and the “data” produced by CKEditor is the HTML outputted by it. So we got stuck on just that.
-
-But that way of thinking was focused in the end-user point of view. Instead, CKEditor is a component to be used by developers to bring their solutions to life. There are also plugin developers that want “data”, just like us when implementing the default plugins. So there is a lot of stuff that we can expose, like commands, configurations, instances, selection, etc. So the editor API is the business logic to be exposed in our Model.
-
-Then, based on that Model, implementations can bring controllers and views that will transform that data into UIs in all their different variations. In fact, that separation will make it much simpler to bring different UI solutions for the very same editor. Read this as Desktop and Mobiles, for example.
-
 ## MVCVM = Model + View + Controller + View Model
 
 CKEditor is based into a variation of MVC, the MVCVM model, composed by the following layers:
@@ -21,6 +13,34 @@ CKEditor is based into a variation of MVC, the MVCVM model, composed by the foll
 * **View Model**: contains a certain format of data which is dedicated to a particular View. It doesn’t know where the data comes from or where it’ll be used This data can come straight from the Model or it can be derived from it. It can be even created by the Controller exclusively, without any Model interaction. 
 
 In practice, the addition of View Model makes the Controller code much cleaner and organized and helps on testing as dumb View Models can be used to tests Views and View Model reactions can be checked even when Views are not available.
+
+## The “Model”
+
+We had troubles earlier to defined what is the Model in CKEditor. That’s because we automatically translate it to “data” when thinking about it and the “data” produced by CKEditor is the HTML outputted by it. So we got stuck on just that.
+
+But that way of thinking was focused in the end-user point of view. Instead, CKEditor is a component to be used by developers to bring their solutions to life. There are also plugin developers that want “data”, just like us when implementing the default plugins. So there is a lot of stuff that we can expose, like commands, configurations, instances, selection, etc. So the editor API is the business logic to be exposed in our Model.
+
+Then, based on that Model, implementations can bring controllers and views that will transform that data into UIs in all their different variations. In fact, that separation will make it much simpler to bring different UI solutions for the very same editor. Read this as Desktop and Mobiles, for example.
+
+### The Model's State
+
+The following is a gross representation of the objects we should find in the CKEditor 5 Model's state:
+
+ * CKEDITOR (non part of the Model)
+   * Editors List (Instances)
+     * Editor
+       * Configurations
+       * Commands List
+       * Plugins List
+       * Language Dictionary
+       * Editable
+       * Selection
+       * Data
+       * Data Processor
+
+The above may not be complete and it doesn't include the attributes exposed by the model. One should expect to find there everything that makes sense in terms of data, from the editor name to configuration options.
+
+To understand better what we could have in the model state, imagine that it should be theoretically possible to serialize the state (e.g. as JSON data) and recreate the very same editor based on it.
 
 ## MVC API
 
