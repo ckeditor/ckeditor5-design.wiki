@@ -17,6 +17,7 @@
  * [Plugins](./Plugins)
  * [Implementations](./Implementations)
 * [Browser Compatibility](./Browser-Compatibility)
+* [Asynchrony and Promises](./Asynchrony-and-Promises)
 * [Modularity and Namespacing](./Modularity-and-Namespacing)
  * [AMD](./AMD)
 * [MVC](./MVC)
