@@ -22,3 +22,4 @@
 * [Asynchrony and Promises](./Asynchrony-and-Promises)
 * [MVC](./MVC)
 * [Configuration](./Configuration)
+* [Editor Instances](./Editor-Instances)
