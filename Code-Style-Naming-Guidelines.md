@@ -5,7 +5,7 @@ Other than the [standard naming convention syntax](./Code-Style#naming), there a
 Private properties and methods are **prefixed with an underscore**:
 
 ```javascript
-  CKE._counter;
+  CKEDITOR._counter;
   something._doInternalTask();
 ```
   
