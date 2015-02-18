@@ -199,7 +199,7 @@ CKEDITOR.ENTER_BR;
 Module dependencies parameter naming follows above conventions, depending on the expected type to be returned:
 
 ```javascript
-CKEDITOR.define( [ 'ckeditor', 'tools', 'mvc/model' ], function( CKE, tools, Model ) {} );
+CKEDITOR.define( [ 'ckeditor', 'tools', 'mvc/model' ], function( CKEDITOR, tools, Model ) {} );
 ```
 
 ***
