@@ -11,14 +11,14 @@ We prefer lowerCamelCase, like `resize.minHeight`, but end users will be able to
 Configuration are set to editor instances in the moment of their creation:
 
 ```js
-var editor = CKEDITOR.create( '#body', {
-        creator: 'inline',
-        language: 'pl',
-        resize: {
-            minHeight: 300,
-            maxHeight: 800
-        }
-    } );
+CKEDITOR.create( '#content', {
+    creator: 'inline',
+    language: 'pl',
+    resize: {
+        minHeight: 300,
+        maxHeight: 800
+    }
+} );
 ```
 
 After creation, it is not possible to set configurations in the editor. Although it is possible to call `editor.config.set()`, it will always throw an error.
@@ -28,16 +28,16 @@ After creation, it is not possible to set configurations in the editor. Although
 To retrieve a configuration value, call `editor.config.get()`:
 
 ```js
-var creator = editor.config.get( 'creator' ),
-    lang = editor.config.get( 'language' ),
-    minHeight = editor.config.get( 'resize.minHeight' );
+var creator = editor.config.get( 'creator' );
+var lang = editor.config.get( 'language' );
+var minHeight = editor.config.get( 'resize.minHeight' );
 ```
 
 It is also possible to use the `Config` class to work on subsets of the configuration:
 
 ```js
-var resize = new Config( editor.config.get( 'resize' ) ),
-    maxHeight = resize.get( 'maxHeight' );
+var resize = new Config( editor.config.get( 'resize' ) );
+var maxHeight = resize.get( 'maxHeight' );
 ```
 
 ## Setting Configuration Defaults Globally
