@@ -72,6 +72,6 @@ Plugin developers have a "shortcut" to define configurations, by including the `
 Defining configurations brings the following benefits:
 
  * It sets default values for the configurations.
- * It make it possible to perform validation on configuration names.
+ * It makes it possible to perform validation on configuration names.
 
 Validation is not performed by the editor by default but it could be done by additional plugins or future editor features.
