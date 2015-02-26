@@ -42,12 +42,15 @@ var maxHeight = resize.get( 'maxHeight' );
 
 ## Setting Configuration Defaults Globally
 
-It is possible to set default value of configurations that will impact on newly created editor instances by manipulating the `CKEDITOR.config` object:
+It is possible to set default value of configurations that will impact on all editor instances by manipulating the `CKEDITOR.config` object:
 
 ```js
 CKEDITOR.config.set( 'language', 'pl' )
 CKEDITOR.config.set( 'resize.minHeight', 400 );
 ```
+
+If an editor instance will not have such configurations set or defined into itself, it will then use the ones from the global defaults.
+
 ## Defining Configurations
 
 Developers bringing features to CKEditor, usually through plugins, should "define" configurations introduced by their code. 
@@ -65,9 +68,9 @@ editor.config.define( {
 } );
 ```
 
-Note that configurations defined in an editor instance will be valid just for it. Calls for `CKEDITOR.config.define()` will be set to all newly created editors.
+Note that configurations defined in an editor instance will be valid just for it. Calls for `CKEDITOR.config.define()` will be available for all editors.
 
-Plugin developers have a "shortcut" to define configurations, by including the `config` property into their plugin class. Configurations available there will be automatically defined by the editor.
+Plugin developers have a "shortcut" to define configurations, by including the `config` property into their plugin class. Configurations available there will be automatically defined into editors using such plugins.
 
 Defining configurations brings the following benefits:
 
