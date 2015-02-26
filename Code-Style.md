@@ -182,6 +182,17 @@ function MyClass() {
 var a = new MyClass();
 ```
 
+Mixins must be named in [UpperCamelCase](http://en.wikipedia.org/wiki/CamelCase), postfixed with "Mixin":
+
+```js
+var SomeMixin = new Mixin( {
+    method1: ...,
+    method2: ...
+} );
+
+SomeMixin.mixin( target );
+```
+
 Global namespacing variables must be named in [ALLCAPS](http://en.wikipedia.org/wiki/All_caps):
 
 ```javascript
