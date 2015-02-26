@@ -33,10 +33,10 @@ var lang = editor.config.get( 'language' );
 var minHeight = editor.config.get( 'resize.minHeight' );
 ```
 
-It is also possible to use the `Config` class to work on subsets of the configuration:
+It is also possible to work with subsets of the configuration:
 
 ```js
-var resize = new Config( editor.config.get( 'resize' ) );
+var resize = editor.config.get( 'resize' );
 var maxHeight = resize.get( 'maxHeight' );
 ```
 
