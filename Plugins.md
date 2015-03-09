@@ -161,19 +161,17 @@ CKEditor guarantees that plugins are initialized in their dependency order. In t
 
 ### Asynchronous Initialization
 
-**TODO: The information in this section is outdated. Asynchronous initialization will be done with promises.**
-
-If plugin initialization is asynchronous, it is enough to include the `done` parameter in the `init()` method, so the editor gets notified about it. For example:
+To enable asynchronous initialization, the `init()` method must return a promise. For example:
 
 ```js
 Plugin.extend( {
-    init: function ( done ) {
-        setTimeout( function () {
-            // Async stuff.
-            done();  // Callback when ready.
-        }, 1000 );
+    init: function () {
+        return new Promise( function( resolve ) {
+            setTimeout( function () {
+                // Async stuff.
+                resolve();  // Resolve when ready.
+            }, 1000 );
+        } );
     }
 } );
 ```
-
-**Warning**: If you don't want to initialize a plugin asynchronously, do not specify the `done` parameter.
