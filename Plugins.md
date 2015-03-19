@@ -151,7 +151,7 @@ CKEDITOR.define( 'plugin!otherplugin', [ 'plugin', 'plugin!example' ], function(
 Each editor may have a different set of plugins enabled. This is defined through its configuration:
 
 ```js
-CKE.create( '#editor', {
+CKEDITOR.create( '#editor', {
     plugins: 'A,B,C,D,E'
 } );
 ```
