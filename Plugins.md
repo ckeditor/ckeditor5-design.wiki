@@ -92,7 +92,7 @@ Plugin dependencies may exist. To specify this, two things are necessary (for ex
  2. Include the dependency in the `CKEDITOR.define` call of the plugin module:
 
 ```js
-CKEDITOR.define( 'plugin!a', [ 'mvc/plugin', 'plugin!b' ], function( Plugin ) {
+CKEDITOR.define( 'plugin!a', [ 'plugin', 'plugin!b' ], function( Plugin ) {
     return Plugin.extend( {
         init: function() {
             // Code goes here.
