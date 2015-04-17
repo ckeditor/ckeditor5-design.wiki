@@ -39,7 +39,7 @@ One important impact of the reading direction of a script is that it drives the 
 
 The following illustrates a theoretical UI dialog in both LTR (left) and RTL (right):
 
-[TODO: Upload image]
+![image](https://cloud.githubusercontent.com/assets/630060/7205455/c83a0ec2-e529-11e4-83ad-433d3e34b804.png)
 
 ## Labels and Text
 
