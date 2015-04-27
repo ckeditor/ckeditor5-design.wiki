@@ -4,7 +4,7 @@ As long as proper plugins are provided, CKEditor is able to accept any kind of d
 
 The following chart illustrates the data processing workflow:
 
-![image](https://cloud.githubusercontent.com/assets/630060/7351386/25a4a328-ed05-11e4-8c7b-d4057fdd44c4.png)
+![image](https://cloud.githubusercontent.com/assets/630060/7351413/527a931c-ed05-11e4-984e-2328c0bb7f60.png)
 
 The API way to set the input and retrieve the output data at runtine is by calling the `editor.setData()` and `editor.getData()` methods, relatively.
 
