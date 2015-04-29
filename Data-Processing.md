@@ -4,7 +4,7 @@ As long as proper plugins are provided, CKEditor is able to accept any kind of d
 
 The following chart illustrates the data processing workflow:
 
-![image](https://cloud.githubusercontent.com/assets/630060/7351413/527a931c-ed05-11e4-984e-2328c0bb7f60.png)
+![image](https://cloud.githubusercontent.com/assets/630060/7369244/bc935b48-edb0-11e4-9d3b-fbaa5c6dd0d1.png)
 
 The API way to set the input and retrieve the output data at runtine is by calling the `editor.setData()` and `editor.getData()` methods, relatively.
 
@@ -35,24 +35,19 @@ In any case, the Data Processor should not be to strict when it comes to the abo
 
 The most common format of "data" used for input and output in CKEditor though is HTML. In such case, the role of the "HTML Data Processor" is to simply create a DOM Document out of the HTML string received on input and "stringify" it again on output.
 
-## Input and Output "HTML"
+## Document (Data) Model Convertion
 
-The one and only data format used by the editor at runtime is HTML. This touches input on load and output on destroy but also other kinds of external data injection, like clipboard pasting or drag-and-drop.
+On load, the Data Processor role is passing to the editor the DOM Document that represents the input "data". This DOM Document serves then as the basis to load the contents into the editor for editing.
 
-Whenever HTML is inputted, the editor receives it in the format of a DOM Document and prepares it to be used. This process involves another API, called "HTML Data Processor".
+With CKEditor 5, we are introducing a new internal representation of the document which is not any more based on the DOM. This includes the "Linear Data" and the "Data Tree" models.
 
-The following are features of the HTML Data Processor, in the input point of view:
+The conversion from DOM Document for the internal Document Model is done by a "Converter". The Converter is coupled with editor features, which are able to translate DOM into linear data and, based on linear data, to render them properly for editing.
 
- * ACF: Filters the DOM, by removing, transforming or replacing nodes, based on features implemented by plugins.
- * Do the necessary tweaks on the DOM to make it properly editable inside browsers. 
- * Apply DOM modification introduced by plugins, usually related to UX features.
- * Filter security issues that may impact the editing experience (see "Security Concerns" bellow).
- 
-The HTML Data Processor participates on the output as well. It generates a "clean" DOM, by removing the above tweaks and modifications, producing the expected output, still in HTML. Following that, this HTML is passed to the final Data Processor convertion.
+Details about this model can be found in the [Document Model] documentation.
 
 ## Security Concerns
 
  * There is the assumption that **the initial data loaded into the editor IS safe**.
  * There is the assumption that **the ouput of the editor MAY NOT be safe**. Any security filtering on it must be done by the application on when receiving the data on the server side.
- * There must be features to protect agains execution of scripts duing the use of the editor.
- * Any HTML string to be loaded should be processed with the [DomParser](https://developer.mozilla.org/en-US/docs/Web/API/DOMParser) class.
+ * There must be features to protect agains execution of scripts duing the use of the editor. These are part of the Converter when building the Document Model.
+ * Whenever paring HTML string, the [DomParser](https://developer.mozilla.org/en-US/docs/Web/API/DOMParser) class should be used.
