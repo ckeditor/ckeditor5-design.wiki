@@ -43,7 +43,7 @@ With CKEditor 5, we are introducing a new internal representation of the documen
 
 The conversion from DOM Document for the internal Document Model is done by a "Converter". The Converter is coupled with editor features, which are able to translate DOM into linear data and, based on linear data, to render them properly for editing.
 
-Details about this model can be found in the [Document Model] documentation.
+Details about this model can be found in the [Document Model](./Document-Model) documentation.
 
 ## Security Concerns
 
