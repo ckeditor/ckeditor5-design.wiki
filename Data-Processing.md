@@ -48,6 +48,6 @@ Details about this model can be found in the [Document Model](./Document-Model) 
 ## Security Concerns
 
  * There is the assumption that **the initial data loaded into the editor IS safe**.
- * There is the assumption that **the ouput of the editor MAY NOT be safe**. Any security filtering on it must be done by the application on when receiving the data on the server side.
+ * There is the assumption that **the output of the editor MAY NOT be safe**. Any security filtering on it must be done by the application on when receiving the data on the server side.
  * There must be features to protect agains execution of scripts duing the use of the editor. These are part of the Converter when building the Document Model.
  * Whenever paring HTML string, the [DomParser](https://developer.mozilla.org/en-US/docs/Web/API/DOMParser) class should be used.
