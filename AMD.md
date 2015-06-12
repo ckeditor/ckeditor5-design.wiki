@@ -12,8 +12,7 @@ CKEditor designed code, like its code, plugins, etc., must always use `CKEDITOR.
 
  * *Root* -> `node_modules/ckeditor-core/src/`<br>
    E.g. `'tools/utils'` points to `node_modules/ckeditor-core/src/tools/utils.js`
-   
- * `plugins!<plugin_name>` -> `node_modules/ckeditor-plugin-<plugin_name>/src/<plugin_name>.js`<br>
+ * `plugins!<plugin_name>` -> `node_modules/ckeditor-plugin-<plugin_name>/src/`<br>
    E.g. `'plugins!image'` points to `node_modules/ckeditor-plugin-image/src/image.js`<br>
    E.g. `'plugins!image/something'` points to `node_modules/ckeditor-plugin-image/src/something.js`
 
