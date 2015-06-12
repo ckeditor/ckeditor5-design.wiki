@@ -36,7 +36,7 @@ require( [ '<ckeditor_distro_path>/ckeditor' ], function( CKEDITOR ) {
 When coding plugins, the following AMD define pattern must be used:
 
 ```js
-CKEDITOR.define( 'plugins!<plugin_name>', [ 'mvc/plugin' ], function( Plugin ) {
+CKEDITOR.define( 'plugins!<plugin_name>', [ 'plugin' ], function( Plugin ) {
 	// Returns an instance of the "Plugin" class.
 	return Plugin.extend( {
 		// Dependencies on other plugins.
