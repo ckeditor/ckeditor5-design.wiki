@@ -9,13 +9,13 @@ Therefore the following is the target browser compatibility for desktop OSs:
  * **Chrome** - latest version on Windows, Mac and Linux.
  * **Safari** - latest version on Mac.
  * **Firefox** - latest version on Windows, Mac and Linux.
- * **IE** - Latest version on Windows.
+ * **IE/Edge** - Latest version on Windows.
 
 The above browsers are to be compatible in their “standards” rendering mode.
 
 ### About Internet Explorer
 
-There are doubts regarding how we are going to support IE in the future. Right now we’re targeting IE11, but once IE12 will be released we’ll review our position to understand if the last two major versions of IE need to be considered.
+There are doubts regarding how we are going to support IE in the future. Right now we’re targeting IE11, but once Edge will be released we’ll review our position to understand if the last two major versions of IE need to be considered.
 
 At the design phase of CKEditor 5, we’re not taking in consideration older versions of IE, not even IE in quirks mode or in compatibility view. By the time CKEditor 5 will be released we’ll verify the current general status of the browser market share and wait for feedback from our community. Based on this we’ll decide whether any further compatibility effort will make sense.
 
@@ -52,7 +52,7 @@ The following is the current summary of environments to get tested:
    * **Chrome** on **Windows** or **Linux** or **Mac**
    * **Firefox** on **Windows** or **Linux** or **Mac**
    * **Safari** on **Mac**
-   * **IE** on **Windows** (any)
+   * **IE/Edge** on **Windows** (any)
  * Mobile:
    * **Chrome** on **Android** (any)
    * **Safari** on **iOS** (latest)
