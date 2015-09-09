@@ -9,7 +9,7 @@ The following are implementations that we should take in consideration during th
  * [Single Line Editor](#single-line-editor-field-like)
  * [Textfield-Like](#textfield-like-toolbar-less)
  * [CKEditor for Mobile](#ckeditor-for-mobile)
- * [YUI Editor and jQuery UI Editor](#yui-editor-and-jquery-ui-editor)
+ * [jQuery UI Editor](#jquery-ui-editor)
  * [Stack Overflow Editor](#stack-overflow-editor)
 
 It may happen that some of them will not be fully developed, but still prototypes should be available so we can prove that the API and the overall CKEditor 5 implementation can satisfy their needs.
@@ -94,11 +94,11 @@ Current applications are moving to mobile. Either mobile only solutions are bein
 
 Mobile is a key requirement for CKEditor 5, so this implementation is clearly our main effort towards this.
 
-## YUI Editor and jQuery UI Editor
+## jQuery UI Editor
 
-These are editors based on CKEditor, but made of UI elements provided by both the [YUI](http://yuilibrary.com/) and [jQuery UI](http://jqueryui.com/) libraries. We should be able to provide all previous described editing models based on toolbars, having just their UI replaced.
+An editor based on CKEditor, but made of UI elements provided by [jQuery UI](http://jqueryui.com/). We should be able to provide all previous described editing models based on toolbars, having just their UI replaced.
 
-Additionally, there should be some level of API integration offered into the native format used by these libraries.
+Additionally, there should be some level of API integration offered into the native format used by this library.
 
 ### Usage
 
