@@ -15,7 +15,7 @@ The above browsers are to be compatible in their “standards” rendering mode.
 
 ### About Internet Explorer
 
-There are doubts regarding how we are going to support IE in the future. Right now we’re targeting IE11, but once Edge will be released we’ll review our position to understand if the last two major versions of IE need to be considered.
+There are doubts regarding how we are going to support IE in the future. Right now we’re targeting IE11, but we’ll review our position to understand if support for IE10 is necessary taken the adoption of IE11 and Edge.
 
 At the design phase of CKEditor 5, we’re not taking in consideration older versions of IE, not even IE in quirks mode or in compatibility view. By the time CKEditor 5 will be released we’ll verify the current general status of the browser market share and wait for feedback from our community. Based on this we’ll decide whether any further compatibility effort will make sense.
 
