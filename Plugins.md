@@ -55,15 +55,15 @@ The entry point of a plugin is a JavaScript file having its name. It defines a m
 
 ```js
 CKEDITOR.define( 'plugin!example', [ 'plugin' ], function( Plugin ) {
-    return Plugin.extend( {
-        init: function() {
+    return class ExamplePlugin extends Plugin {
+        init() {
             // Initialization function.
             // The following extras are available:
             // this.name;
             // this.path;
             // this.editor;
         }
-    } );
+    };
 } );
 ```
 
@@ -93,11 +93,11 @@ Plugin dependencies may exist. To specify this, two things are necessary (for ex
 
 ```js
 CKEDITOR.define( 'plugin!a', [ 'plugin', 'plugin!b' ], function( Plugin ) {
-    return Plugin.extend( {
-        init: function() {
+    return class APlugin extends Plugin {
+        init() {
             // Code goes here.
         }
-    } );
+    };
 } );
 ```
 
@@ -107,24 +107,22 @@ By using AMD features, it is possible to expose plugin features though methods i
 
 ```js
 CKEDITOR.define( 'plugin!example', [ 'plugin' ], function( Plugin ) {
-    var ExamplePlugin = Plugin.extend( {
-        init: function() {
+    return class ExamplePlugin extends Plugin {
+        init() {
             ...
-        },
+        }
         
         // Exposes a feature as an instance method.
-        someInstanceMethod: function() {
+        someInstanceMethod() {
             ...
             // Has access to this.editor, etc.
         }
-    } );
-    
-    // Exposes a feature as a static method.
-    ExamplePlugin.someStaticMethod = function() {
-        ...
+
+        // Exposes a feature as a static method.
+        static someStaticMethod() {
+            ...
+        }
     };
-    
-    return ExamplePlugin;
 } );
 ```
 
@@ -134,15 +132,15 @@ Other plugins can use these features in this way:
 // Add "example" as a dependency. This makes the static methods available as well as
 // guarantees that "example" will be initialized before "otherplugin".
 CKEDITOR.define( 'plugin!otherplugin', [ 'plugin', 'plugin!example' ], function( Plugin, Example ) {
-    return Plugin.extend( {
-        init: function() {
+    return class OtherPlugin extends Plugin {
+        init() {
             // Call the feature exposed in the plugin instance.
             this.editor.plugins.example.someInstanceMethod();
             
             // Call the feature exposed as a static method.
             Example.someStaticMethod();
         }
-    } );
+    };
 } );
 ```
 
@@ -164,14 +162,14 @@ CKEditor guarantees that plugins are initialized in their dependency order. In t
 To enable asynchronous initialization, the `init()` method must return a promise. For example:
 
 ```js
-Plugin.extend( {
-    init: function () {
+class extends Plugin {
+    init() {
         return new Promise( function( resolve ) {
             setTimeout( function () {
                 // Async stuff.
-                resolve();  // Resolve when ready.
+                resolve(); // Resolve when ready.
             }, 1000 );
         } );
     }
-} );
+}
 ```
