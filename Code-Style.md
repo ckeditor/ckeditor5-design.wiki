@@ -149,7 +149,22 @@ Whenever there is a multi-line function call:
 * put every param in a separate line indented by one tab
 * put the last closing parenthesis in new line, at the same indendation as the call beginning
 
-```
+Examples:
+```javascript
+fooBar(
+	function() {
+		// ... code
+	}
+);
+
+fooBar(
+	new MyClass(
+		'Some long params',
+		'To make this',
+		'Multi line'
+	)
+);
+
 fooBar(
 	'A very long string',
 	function() {
