@@ -6,6 +6,7 @@ Status: **Working Draft** ([#5](//github.com/ckeditor/v5-protos/issues/5))
 [Whitespace](#whitespace)<br>
 [Indentation](#indentation)<br>
 [Braces](#braces)<br>
+[Multi-line statements and calls](#multiline)<br>
 [Strict Mode](#strict-mode)<br>
 [Naming](#naming)<br>
 [Strings](#strings)<br>
@@ -137,6 +138,34 @@ try {
 } catch ( e ) {
 	// Statements
 }
+```
+
+***
+
+### Multi-line statements and calls
+
+Whenever there is a multi-line function call:
+* put the first param in a new line
+* put every param in a separate line indented by one tab
+* put the last closing parenthesis in new line, at the same indendation as the call beginning
+
+```
+fooBar(
+	'A very long string',
+	function() {
+		// ... some kind
+		// ... of a
+		// ... callback
+	},
+	5,
+	new MyClass(
+		'It looks well',
+		paramA,
+		paramB,
+		new ShortClass( 2, 3, 5 ),
+		'Even when nested'
+	)
+);
 ```
 
 ***
