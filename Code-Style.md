@@ -6,7 +6,7 @@ Status: **Working Draft** ([#5](//github.com/ckeditor/v5-protos/issues/5))
 [Whitespace](#whitespace)<br>
 [Indentation](#indentation)<br>
 [Braces](#braces)<br>
-[Multi-line statements and calls](#multiline)<br>
+[Multi-line statements and calls](#multi-line-statements-and-calls)<br>
 [Strict Mode](#strict-mode)<br>
 [Naming](#naming)<br>
 [Strings](#strings)<br>
