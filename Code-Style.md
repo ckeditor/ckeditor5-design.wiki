@@ -151,6 +151,12 @@ Whenever there is a multi-line function call:
 
 Examples:
 ```javascript
+var myObj = new MyClass(
+	'Some long params',
+	'To make this',
+	'Multi line'
+);
+
 fooBar(
 	function() {
 		// ... code
