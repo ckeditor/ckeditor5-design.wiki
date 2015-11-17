@@ -39,6 +39,8 @@ The most common format of "data" used for input and output in CKEditor though is
 
 On load, the Data Processor role is passing to the editor the DOM Document that represents the input "data". This DOM Document serves then as the basis to load the contents into the editor for editing.
 
+// TODO: the following is not any more true.
+
 With CKEditor 5, we are introducing a new internal representation of the document which is not any more based on the DOM. This includes the "Linear Data" and the "Data Tree" models.
 
 The conversion from DOM Document for the internal Document Model is done by a "Converter". The Converter is coupled with editor features, which are able to translate DOM into linear data and, based on linear data, to render them properly for editing.
