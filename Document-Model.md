@@ -1,4 +1,4 @@
-CKEditor 5 doesn't use any more a DOM Document as its main data model. Instead, it introduces a new data model that represents the editable contents. It is generally referenced as the "Document Model" and it has two representations: the **Linear Data** and the **Data Tree**.
+CKEditor 5 doesn't use any more a DOM as its main data model. Instead, it introduces a new data model that represents the editable contents. It is generally referenced as the "Document Model" and it has two representations: the **Linear Data** and the **Data Tree**.
 
 ## The Linear Data
 
