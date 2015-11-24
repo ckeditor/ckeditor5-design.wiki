@@ -1,6 +1,6 @@
 ## Input and Output "Data"
 
-As long as proper plugins are provided, CKEditor is able to accept any kind of data on input and output. By input and output, we mean the data that is loaded on editor creation and the final data produced by the editor when it is destroyed.
+As long as proper plugins are provided, CKEditor is able to accept any kind of data on input and output. By input and output, we mean the data that is loaded during editor creation and the final data produced by the editor when it is destroyed.
 
 The following chart illustrates the data processing workflow:
 
@@ -29,7 +29,7 @@ There are no expectations for the Data Processor to filter the DOM produced by i
  * Deprecated elements should be avoided.
  * Whenever possible, matching the default strategy used by CKEditor features should prevale. For example, the kind of element to use to represent colors in text.
 
-In any case, the Data Processor should not be to strict when it comes to the above. It should focus on being reliable when it comes to converting from the original format to HTML. It will be then the editor job to filter and manipulate the DOM produced by the Data Processor according to its features and configurations.
+In any case, the Data Processor should not be too strict when it comes to the above. It should focus on being reliable when it comes to converting from the original format to HTML. It will be then the editor job to filter and manipulate the DOM produced by the Data Processor according to its features and configurations.
 
 ### What if "Data" is "HTML"?
 
@@ -39,17 +39,11 @@ The most common format of "data" used for input and output in CKEditor though is
 
 On load, the Data Processor role is passing to the editor the DOM Document that represents the input "data". This DOM Document serves then as the basis to load the contents into the editor for editing.
 
-// TODO: the following is not any more true.
-
-With CKEditor 5, we are introducing a new internal representation of the document which is not any more based on the DOM. This includes the "Linear Data" and the "Data Tree" models.
-
-The conversion from DOM Document for the internal Document Model is done by a "Converter". The Converter is coupled with editor features, which are able to translate DOM into linear data and, based on linear data, to render them properly for editing.
-
-Details about this model can be found in the [Document Model](./Document-Model) documentation.
+With CKEditor 5, we are introducing a new internal representation of the document which is not any more based on the DOM. The conversion from DOM Document for the internal Document Model is done by a "Converter". The Converter is coupled with editor features, which are able to translate DOM into internal data format and, based on that data, to render them properly for editing.
 
 ## Security Concerns
 
  * There is the assumption that **the initial data loaded into the editor IS safe**.
- * There is the assumption that **the output of the editor MAY NOT be safe**. Any security filtering on it must be done by the application on when receiving the data on the server side.
- * There must be features to protect agains execution of scripts duing the use of the editor. These are part of the Converter when building the Document Model.
- * Whenever paring HTML string, the [DomParser](https://developer.mozilla.org/en-US/docs/Web/API/DOMParser) class should be used.
+ * There is the assumption that **the output of the editor MAY NOT be safe**. Any security filtering on it must be done by the application when receiving the data on the server side.
+ * There must be features to protect against execution of scripts during the use of the editor. These are handled by Converters when building the Document Model.
+ * Whenever parsing HTML string, the [DomParser](https://developer.mozilla.org/en-US/docs/Web/API/DOMParser) class should be used.
