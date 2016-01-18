@@ -11,7 +11,8 @@ Status: **Working Draft** ([#5](//github.com/ckeditor/v5-protos/issues/5))
 [Naming](#naming)<br>
 [Strings](#strings)<br>
 [Comments](#comments)<br>
-[Privates](#privates)
+[Privates](#privates)<br>
+[Getters](#getters)
 
 ***
 
@@ -356,3 +357,27 @@ _myPrivateMethod: function() {
 ```
 
 Privates should be used by local code only and are not guaranteed for backwards compatibility or to even exist on future versions. Therefore cross-code usage is not recommended.
+
+***
+
+### Getters
+
+You can use ES6 getters to simplify class API:
+
+```javascript
+class Position {
+	// ...
+	get offset() {
+		return this.path[ this.path.length - 1 ];
+	}
+}
+```
+
+Getter should feel like a natural property. There are several rules you have to follow when creating getters:
+* they are fast:
+ * avoid using loops,
+ * avoid calling methods of this instance unless you are sure that their performance / complexity won't change in the future (i.e. using helper functions is okay),
+ * do not call methods of objects of other classes (this is too risky, we won't remember to control their performance / complexity),
+* they do not throw,
+* they do not change object state,
+* they do not return new instances of an object every time (so `foo.bar == foo.bar` is true). It is okay to create a new instance for the first call and cache it if it's possible.
