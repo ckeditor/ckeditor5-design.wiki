@@ -86,12 +86,6 @@ for ( let i = 0; i < 100; i++ ) {
 **Multiple variables declaration** indented with 1 tab:
 
 ```javascript
-let a;
-let b = 10;
-let c = foo();
-```
-
-```javascript
 switch ( a ) {
 	case 1:
 		// Statements
