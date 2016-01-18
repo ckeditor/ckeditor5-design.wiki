@@ -45,7 +45,7 @@ foo( bar() );
 No whitespace for **empty parenthesis**:
 
 ```javascript
-var a = function() {
+let a = function() {
 	// Statements
 };
 
@@ -55,12 +55,11 @@ a();
 No whitespace **before colon and semicolon**:
 
 ```javascript
-var a = 1,
-	b = 2;
+let a, b;
 
 a( 1, 2, 3 );
 
-for ( var i = 0; i < 100; i++ ) {
+for ( let i = 0; i < 100; i++ ) {
 	// Statements
 }
 ```
@@ -87,9 +86,9 @@ for ( var i = 0; i < 100; i++ ) {
 **Multiple variables declaration** indented with 1 tab:
 
 ```javascript
-var a,
-	b = 10,
-	c = foo();
+let a;
+let b = 10;
+let c = foo();
 ```
 
 ```javascript
@@ -153,7 +152,7 @@ Whenever there is a multi-line function call:
 
 Examples:
 ```javascript
-var myObj = new MyClass(
+let myObj = new MyClass(
 	'Some long params',
 	'To make this',
 	'Multi line'
@@ -212,8 +211,8 @@ The following are lexical rules for naming. Check [Naming Guidelines](./Code-Sty
 Variable, functions, namespaces, parameters and all undocumented cases must be named in [lowerCamelCase](http://en.wikipedia.org/wiki/CamelCase):
 
 ```javascript
-var a,
-	myLongNamedVariable = true;
+let a;
+let myLongNamedVariable = true;
 
 function foo() {
 }
@@ -231,13 +230,13 @@ Classes must be named in [UpperCamelCase](http://en.wikipedia.org/wiki/CamelCase
 function MyClass() {
 }
 
-var a = new MyClass();
+let a = new MyClass();
 ```
 
 Mixins must be named in [UpperCamelCase](http://en.wikipedia.org/wiki/CamelCase), postfixed with "Mixin":
 
 ```js
-var SomeMixin = new Mixin( {
+let SomeMixin = new Mixin( {
     method1: ...,
     method2: ...
 } );
@@ -249,7 +248,7 @@ Global namespacing variables must be named in [ALLCAPS](http://en.wikipedia.org/
 
 ```javascript
 // The main entry point of the CKEditor API
-var CKEDITOR = {};
+let CKEDITOR = {};
 ```
 
 ***
@@ -259,20 +258,20 @@ var CKEDITOR = {};
 Use **single quotes**:
 
 ```javascript
-var a = 'I\'m an example for quotes';
+let a = 'I\'m an example for quotes';
 ```
 
 Long strings should be **concatenated with plus** (`+`):
 
 ```javascript
-var html = 'Line 1\n' +
+let html = 'Line 1\n' +
 	'Line 2\n' +
 	'Line 3';
 ```
 Strings of HTML should use indentation for readability:
 
 ```javascript
-var html = 
+let html = 
 	'<p>' +
 		'<span>' + a + '</span>' +
 	'</p>';
