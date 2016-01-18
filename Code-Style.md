@@ -252,18 +252,6 @@ Global namespacing variables must be named in [ALLCAPS](http://en.wikipedia.org/
 var CKEDITOR = {};
 ```
 
-Constant-like properties must be named in [ALLCAPS](http://en.wikipedia.org/wiki/All_caps) with words separated by underscore:
-
-```javascript
-const PI = 3.14
-```
-
-Module dependencies parameter naming follows above conventions, depending on the expected type to be returned:
-
-```javascript
-CKEDITOR.define( [ 'ckeditor', 'tools', 'mvc/model' ], function( CKEDITOR, tools, Model ) {} );
-```
-
 ***
 
 ### Strings
