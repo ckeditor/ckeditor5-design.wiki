@@ -83,20 +83,6 @@ for ( let i = 0; i < 100; i++ ) {
 } )();
 ```
 
-**Multiple variables declaration** indented with 1 tab:
-
-```javascript
-switch ( a ) {
-	case 1:
-		// Statements
-		break;
-	case 2:
-		// Statements
-	default:
-		// Statements	
-}
-```
-
 **Multiple lines condition**. Use **one tab** for each line:
 
 ```javascript
