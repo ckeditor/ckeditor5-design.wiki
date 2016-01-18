@@ -10,6 +10,7 @@ Status: **Working Draft** ([#5](//github.com/ckeditor/v5-protos/issues/5))
 [Strict Mode](#strict-mode)<br>
 [Naming](#naming)<br>
 [Strings](#strings)<br>
+[Enumerables](#enumerables)<br>
 [Comments](#comments)<br>
 [Privates](#privates)<br>
 [Getters](#getters)
@@ -257,24 +258,6 @@ Constant-like properties must be named in [ALLCAPS](http://en.wikipedia.org/wiki
 const PI = 3.14
 ```
 
-Enumerable constants (i.e. used as flag parameters or returned enums) should be defined as strings:
-```javascript
-function comparePositions( a, b ) {
-  // ...
-  return 'AFTER';
-  // ...
-  return 'BEFORE';
-  // ...
-  return 'SAME';
-}
-
-// ...
-
-if ( comparePositions( a, b ) == 'SAME' ) {
- // ...
-}
-```
-
 Module dependencies parameter naming follows above conventions, depending on the expected type to be returned:
 
 ```javascript
@@ -305,6 +288,38 @@ var html =
 	'<p>' +
 		'<span>' + a + '</span>' +
 	'</p>';
+```
+
+***
+
+### Enumerables
+
+Enumerable constants (i.e. used as flag parameters or returned enums) should be defined as strings and documented using `@typedef`:
+
+```javascript
+/**
+ * Enum type that specifies relation between two positions.
+ * Possible values: `'AFTER'`, `'BEFORE'`, `'SAME'`.
+ * @typedef {String} PositionRelation
+ */
+
+/**
+ * @returns {PositionRelation} Relation between given positions.
+ */
+function comparePositions( a, b ) {
+  // ...
+  return 'AFTER';
+  // ...
+  return 'BEFORE';
+  // ...
+  return 'SAME';
+}
+
+// ...
+
+if ( comparePositions( a, b ) == 'SAME' ) {
+ // ...
+}
 ```
 
 ***
