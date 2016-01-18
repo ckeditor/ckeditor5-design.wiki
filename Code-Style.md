@@ -254,8 +254,25 @@ var CKEDITOR = {};
 Constant-like properties must be named in [ALLCAPS](http://en.wikipedia.org/wiki/All_caps) with words separated by underscore:
 
 ```javascript
-CKEDITOR.ENTER_P;
-CKEDITOR.ENTER_BR;
+const PI = 3.14
+```
+
+Enumerable constants (i.e. used as flag parameters or returned enums) should be defined as strings:
+```javascript
+function comparePositions( a, b ) {
+  // ...
+  return 'AFTER';
+  // ...
+  return 'BEFORE';
+  // ...
+  return 'SAME';
+}
+
+// ...
+
+if ( comparePositions( a, b ) == 'SAME' ) {
+ // ...
+}
 ```
 
 Module dependencies parameter naming follows above conventions, depending on the expected type to be returned:
