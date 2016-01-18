@@ -65,7 +65,7 @@ this.getStatus();
 this.setStatus( 1 );
 editor.editable = x; // setter
 ```
-### General
+### Shortcuts
 
 For variables and parameters, **commonly accepted short versions** for long names are fine:
 
@@ -83,3 +83,15 @@ this.config;
 this.deps;
 this.id;
 ```
+
+### Acronyms and proper names
+
+Acronyms and, partially, proper names are naturally written in uppercase. This may stand against code style rules described above - especially when there is a need to include acronym or proper name in variable or class name. In such case, one should follow these rules:
+* acronyms:
+ * all lowercase if at the beginning of the variable name: `let domError`
+ * default camel case at the beginning of the class name: `class DomError`
+ * default camel case inside variable / class name: `function getDomError()`
+* proper names:
+ * all lowercase if at the beginning of the variable: `let ckeditorError`
+ * original case if at the beginning of the class name: `class CKEditorError`
+ * original case inside variable / class name: `function getCKEditorError()`
