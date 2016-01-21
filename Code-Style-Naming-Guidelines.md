@@ -77,10 +77,8 @@ The following are **the only short versions accepted for property names**:
 
 ```javascript
 this.attrs;
-this.el;
 this.lang;
 this.config;
-this.deps;
 this.id;
 ```
 
