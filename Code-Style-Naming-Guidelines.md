@@ -70,13 +70,12 @@ editor.editable = x; // setter
 For variables and parameters, **commonly accepted short versions** for long names are fine:
 
 ```javascript
-var attrs, doc, el, fn, deps, err, id, args, uid;
+var attr, doc, el, fn, deps, err, id, args, uid;
 ```
 
 The following are **the only short versions accepted for property names**:
 
 ```javascript
-this.attrs;
 this.lang;
 this.config;
 this.id;
