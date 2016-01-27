@@ -25,9 +25,6 @@ The CKEditor 5 prototyping and design playground.
 
 The CKEditor 5 Core API. It provides the entry point for interaction with the API as well as the basic infrastructure used in it.
 
-## ckeditor5-plugin-&lt;plugin-name&gt;
+## ckeditor5-*
 
-Several repos will be available, one for each CKEditor 5 targeted plugin. Each plugin will share the following:
-
- * A `README.md` file with information about the plugin.
- * GitHub issues pages, to handle issues relative to the plugin exclusively.
+Several repos will be available for CKEditor 5 targeted packages. Those may contain features, UI libraries, themes, etc. Issues for the specific packages are handled on their repositories in GitHub directly.
