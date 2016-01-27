@@ -1,9 +1,27 @@
-Unlike version 4, CKEditor 5 will not be made of a single codebase anymore. It’ll be split into several separate projects, each one fulfilling a different scope:
+Unlike version 4, CKEditor 5 will not be made of a single codebase anymore. We can define logical separation into 5 different sets of components and physical separation of the code into [npm](http://npmjs.com) packages.
 
- * **CKEditor Library**: the heart of the project. A generic library for editing.
- * **CKEditor UI Library**: a reusable set of UI elements targeted to editing solutions.
- * **Plugins**: bringing features to CKEditor, based on the library API.
- * **Implementations**: different editing solutions ready to be used, making use of the above building blocks.
+Logically, the project will consist of:
+
+* **CKEditor Library**: the heart of the project. A generic library for editing.
+* **CKEditor UI Library**: a reusable set of UI elements targeted to editing solutions.
+* **Themes**: TODO.
+* **Features**: modules bringing features to CKEditor, based on the library API.
+* **Creators**: different editing solutions ready to be used, making use of the above building blocks.
+
+At the same time, the project will also be split physically into multiple [npm](http://npmjs.com) packages, each fulfilling one or more of the above roles. It's recommended that each package is kept in a separate Git repository.
+
+The main Git repositories are described in the [Repositories](https://github.com/ckeditor/ckeditor5-design/wiki/Repositories) article.
+
+The CKEditor 5 package names should be prefixed with `ckeditor5-*` and they should fall into one of the below categories:
+
+* [`ckeditor5`](https://github.com/ckeditor/ckeditor5) – the main CKEditor 5 package.
+* [`ckeditor5-core`](https://github.com/ckeditor/ckeditor5-core) – the CKEditor 5 API.
+* `ckeditor5-ui-*` – packages implementing the UI library (called also UI components), e.g. the default UI library – [`ckeditor5-ui-default`](https://github.com/ckeditor/ckeditor5-ui-default).
+* `ckeditor5-theme-*` – packages containing themes, e.g. the `ckeditor5-theme-base` theme.
+* `ckeditor5-creator-*` – packages containing creators, e.g [`ckeditor5-creator-classic`](https://github.com/ckeditor/ckeditor5-creator-classic) and [`ckeditor5-creator-inline`](https://github.com/ckeditor/ckeditor5-creator-inline).
+* `ckeditor5-*` – all other packages containing features and additional tool libraries, e.g. [`ckeditor5-link`](https://github.com/ckeditor/ckeditor5-link).
+
+As mentioned above, it is possible that a single package falls into more than one logical category. However, it's recommended that each package served one role.
 
 ## The CKEditor Library
 
@@ -50,7 +68,7 @@ There is a good chance that the CKEditor UI Library will have its mobile variant
 
 When it comes to skins, it is quite dependent on the UI library in use. Therefore, the entire concept of skins will be delivered by the UI library itself, which will define if and how skins can be managed.
 
-## Plugins
+## Features
 
 **(tl;dr) Plugins have the role of bringing features. In the first stage we may expect features dedicated to create good quality web content.**
 
