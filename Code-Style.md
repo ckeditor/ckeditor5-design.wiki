@@ -1,6 +1,3 @@
-Status: **Working Draft** ([#5](//github.com/ckeditor/v5-protos/issues/5))
-
-***
 
 [General](#general)<br>
 [Whitespace](#whitespace)<br>
