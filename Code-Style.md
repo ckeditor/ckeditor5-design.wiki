@@ -277,6 +277,7 @@ Enumerable constants (i.e. used as flag parameters or returned enums) should be 
  * Enum type that specifies relation between two positions.
  *
  * Possible values: `'AFTER'`, `'BEFORE'`, `'SAME'`.
+ *
  * @typedef {String} PositionRelation
  */
 
