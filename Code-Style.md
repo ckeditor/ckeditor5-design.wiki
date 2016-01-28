@@ -393,6 +393,8 @@ Getter should feel like a natural property. There are several rules you have to 
 * they do not change object state,
 * they do not return new instances of an object every time (so `foo.bar == foo.bar` is true). It is okay to create a new instance for the first call and cache it if it's possible.
 
+***
+
 ### Order Within Class Definition
 
 Within class definition the methods and properties should be ordered as follows:
