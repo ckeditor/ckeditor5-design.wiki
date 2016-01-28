@@ -1,11 +1,12 @@
-Unlike version 4, CKEditor 5 will not be made of a single codebase anymore. We can define logical separation into four different building blocks and physical separation of the code into [npm](http://npmjs.com) packages.
+Unlike version 4, CKEditor 5 will not be made of a single codebase anymore. We can define logical separation into five different building blocks and physical separation of the code into [npm](http://npmjs.com) packages.
 
 Logically, the project consists of:
 
 * **CKEditor Library**: the heart of the project. A generic library for editing.
 * **CKEditor UI Library**: a reusable set of UI elements targeted to editing solutions.
 * **Features**: modules bringing features to CKEditor, based on the library API.
-* **Implementations** (aka "creators"): different editing solutions ready to be used, making use of the above building blocks.
+* **Creators**: modules implementing editor bootstrapping logic.
+* **Implementations**: different editing solutions ready to be used, making use of the above building blocks.
 
 At the same time, the project will also be split physically into multiple [npm](http://npmjs.com) packages, each fulfilling one or more of the above roles. A package can contain multiple [JavaScript modules](./Modularity-and-Namespacing#modularity) implementing features, utils, ui components and other building blocks. Packages can also contain themes. As mentioned earlier, it's possible that a single package falls into more than one logical category. However, it's recommended that each package serves just one role.
 
@@ -85,15 +86,19 @@ It is way too easy to introduce features that are attractive to the eyes of end 
 
 In any case, let’s also keep in mind that still a good part of our users want to have formatting features (no matter what). Additionally, CKEditor can be built to be a “word processor”, where no web content rules apply. Therefore the possibility of having quality formatting features also made available is not out of question.
 
+## Creators
+
+The creators are pieces of code which can be used by developer to quickly bootstrap a specific kind of an editor. For instance, [ckeditor5-creator-classic](https://github.com/ckeditor/ckeditor5-creator-classic) will create an editor with a static toolbar and iframed editable below it. It will use existing building blocks and glue them together in a ready-to-use package.
+
 ## Implementations
 
-**(tl;dr) Implementations are the final products delivered to end-developers. We should expect current classic and inline editors to be available, along with new solutions. There must be cross-compatibility for data produced with different implementations on the same configurations/systems.**
+**(tl;dr) Implementations are the final products delivered to end-developers, an extension to CKEditor 4 presets. Implementations use previously described building blocks to created ready-to-use solutions. There must be cross-compatibility for data produced with different implementations on the same configurations/systems.**
 
-Implementations represent the final product of the entire CKEditor project. They make use of the previously described building blocks (CKEditor Library, UI and feature modules), bringing to light the editing solutions to be used by developers inside their applications.
+Implementations represent the final product of the entire CKEditor project. They make use of the previously described building blocks (CKEditor Library, UI, creators and feature modules), bringing to light the editing solutions to be used by developers inside their applications. While creators define only how the editor is built, the implementations define also the set of editing and UI features which should be loaded.
 
 The following are some sample implementation solutions:
 
- * The normal editing box we offer today (classic editor).
+ * The normal editing box we offer today (classic editor with the standard preset).
  * Floating toolbar for inline editing (inline editor).
  * One line field editing.
  * Top toolbar for whole page editing.
