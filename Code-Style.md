@@ -37,7 +37,7 @@ function foo( a, b, c, d, e ) {
 
 foo( bar() );
 
-( function() {
+( () => {
 	// Closure code
 } )(); 
 ```
@@ -45,7 +45,7 @@ foo( bar() );
 No whitespace for **empty parenthesis**:
 
 ```javascript
-let a = function() {
+let a = () => {
 	// Statements
 };
 
@@ -207,7 +207,7 @@ CKEDITOR.longNamedNamespace;
 Classes must be named in [UpperCamelCase](http://en.wikipedia.org/wiki/CamelCase):
 
 ```javascript
-function MyClass() {
+class MyClass() {
 }
 
 let a = new MyClass();
@@ -228,7 +228,7 @@ Global namespacing variables must be named in [ALLCAPS](http://en.wikipedia.org/
 
 ```javascript
 // The main entry point of the CKEditor API
-let CKEDITOR = {};
+const CKEDITOR = {};
 ```
 
 ***
@@ -248,13 +248,22 @@ let html = 'Line 1\n' +
 	'Line 2\n' +
 	'Line 3';
 ```
+
+or template strings can be used (note that lines 2nd and 3rd will be indented in this case):
+
+```javascript
+let html = `Line 1
+	Line 2
+	Line 3`;
+```
+
 Strings of HTML should use indentation for readability:
 
 ```javascript
 let html = 
-	'<p>' +
-		'<span>' + a + '</span>' +
-	'</p>';
+	`<p>
+		<span>${ a }</span>
+	</p>`;
 ```
 
 ***
@@ -266,6 +275,7 @@ Enumerable constants (i.e. used as flag parameters or returned enums) should be 
 ```javascript
 /**
  * Enum type that specifies relation between two positions.
+ *
  * Possible values: `'AFTER'`, `'BEFORE'`, `'SAME'`.
  * @typedef {String} PositionRelation
  */
@@ -274,18 +284,18 @@ Enumerable constants (i.e. used as flag parameters or returned enums) should be 
  * @returns {PositionRelation} Relation between given positions.
  */
 function comparePositions( a, b ) {
-  // ...
-  return 'AFTER';
-  // ...
-  return 'BEFORE';
-  // ...
-  return 'SAME';
+	// ...
+	return 'AFTER';
+	// ...
+	return 'BEFORE';
+	// ...
+	return 'SAME';
 }
 
 // ...
 
 if ( comparePositions( a, b ) == 'SAME' ) {
- // ...
+	// ...
 }
 ```
 
@@ -305,7 +315,7 @@ if ( comparePositions( a, b ) == 'SAME' ) {
  *
  * @returns {Object} Something.
  */
-someMethod: function() {
+someMethod() {
 	// Statements
 }
 ```
