@@ -13,7 +13,8 @@ Status: **Working Draft** ([#5](//github.com/ckeditor/v5-protos/issues/5))
 [Enumerables](#enumerables)<br>
 [Comments](#comments)<br>
 [Privates](#privates)<br>
-[Getters](#getters)
+[Getters](#getters)<br>
+[Order Within Class Definition](#order-within-class-definition)
 
 ***
 
@@ -391,3 +392,17 @@ Getter should feel like a natural property. There are several rules you have to 
 * they do not throw,
 * they do not change object state,
 * they do not return new instances of an object every time (so `foo.bar == foo.bar` is true). It is okay to create a new instance for the first call and cache it if it's possible.
+
+### Order Within Class Definition
+
+Within class definition the methods and properties should be ordered as follows:
+
+1. constructor,
+2. gettters/setters,
+3. iterators,
+4. public instance methods,
+5. public static methods,
+6. private/protected instance methods,
+7. private/protected static methods.
+
+Order within each group is left for the implementor. 
