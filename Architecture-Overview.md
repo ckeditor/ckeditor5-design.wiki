@@ -11,12 +11,12 @@ At the same time, the project will also be split physically into multiple [npm](
 
 The CKEditor 5 package names should be prefixed with `ckeditor5-*` and they should fall into one of the below categories:
 
-* [`ckeditor5`](https://github.com/ckeditor/ckeditor5) – the main CKEditor 5 package.
-* [`ckeditor5-core`](https://github.com/ckeditor/ckeditor5-core) – the CKEditor 5 API.
-* `ckeditor5-ui-*` – packages implementing the UI library (called also UI components), e.g. the default UI library – [`ckeditor5-ui-default`](https://github.com/ckeditor/ckeditor5-ui-default).
-* `ckeditor5-theme-*` – packages containing themes, e.g. the `ckeditor5-theme-base` theme.
-* `ckeditor5-creator-*` – packages containing creators, e.g [`ckeditor5-creator-classic`](https://github.com/ckeditor/ckeditor5-creator-classic) and [`ckeditor5-creator-inline`](https://github.com/ckeditor/ckeditor5-creator-inline).
-* `ckeditor5-*` – all other packages containing features and additional tool libraries, e.g. [`ckeditor5-link`](https://github.com/ckeditor/ckeditor5-link).
+* [__ckeditor5__](https://github.com/ckeditor/ckeditor5) – the main CKEditor 5 package.
+* [__ckeditor5-core__](https://github.com/ckeditor/ckeditor5-core) – the CKEditor 5 API.
+* __ckeditor5-ui-*__ – packages implementing the UI library (called also UI components), e.g. the default UI library – [ckeditor5-ui-default](https://github.com/ckeditor/ckeditor5-ui-default).
+* __ckeditor5-theme-*__ – packages containing themes, e.g. the ckeditor5-theme-base theme.
+* __ckeditor5-creator-*__ – packages containing creators, e.g [ckeditor5-creator-classic](https://github.com/ckeditor/ckeditor5-creator-classic) and [ckeditor5-creator-inline](https://github.com/ckeditor/ckeditor5-creator-inline).
+* __ckeditor5-*__ – all other packages containing features and additional tool libraries, e.g. [ckeditor5-link](https://github.com/ckeditor/ckeditor5-link).
 
 It is recommended that each package is kept in a separate Git repository. The main Git repositories are described in the [Repositories](https://github.com/ckeditor/ckeditor5-design/wiki/Repositories) article and match official packages 1:1.
 
