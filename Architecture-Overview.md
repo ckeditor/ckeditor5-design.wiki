@@ -1,16 +1,13 @@
-Unlike version 4, CKEditor 5 will not be made of a single codebase anymore. We can define logical separation into 5 different sets of components and physical separation of the code into [npm](http://npmjs.com) packages.
+Unlike version 4, CKEditor 5 will not be made of a single codebase anymore. We can define logical separation into four different building blocks and physical separation of the code into [npm](http://npmjs.com) packages.
 
-Logically, the project will consist of:
+Logically, the project consists of:
 
 * **CKEditor Library**: the heart of the project. A generic library for editing.
 * **CKEditor UI Library**: a reusable set of UI elements targeted to editing solutions.
-* **Themes**: TODO.
 * **Features**: modules bringing features to CKEditor, based on the library API.
-* **Creators**: different editing solutions ready to be used, making use of the above building blocks.
+* **Implementations** (aka "creators"): different editing solutions ready to be used, making use of the above building blocks.
 
-At the same time, the project will also be split physically into multiple [npm](http://npmjs.com) packages, each fulfilling one or more of the above roles. It's recommended that each package is kept in a separate Git repository.
-
-The main Git repositories are described in the [Repositories](https://github.com/ckeditor/ckeditor5-design/wiki/Repositories) article.
+At the same time, the project will also be split physically into multiple [npm](http://npmjs.com) packages, each fulfilling one or more of the above roles. A package can contain multiple [JavaScript modules](./Modularity-and-Namespacing#modularity) implementing features, utils, ui components and other building blocks. Packages can also contain themes. As mentioned earlier, it's possible that a single package falls into more than one logical category. However, it's recommended that each package serves just one role.
 
 The CKEditor 5 package names should be prefixed with `ckeditor5-*` and they should fall into one of the below categories:
 
@@ -21,7 +18,7 @@ The CKEditor 5 package names should be prefixed with `ckeditor5-*` and they shou
 * `ckeditor5-creator-*` – packages containing creators, e.g [`ckeditor5-creator-classic`](https://github.com/ckeditor/ckeditor5-creator-classic) and [`ckeditor5-creator-inline`](https://github.com/ckeditor/ckeditor5-creator-inline).
 * `ckeditor5-*` – all other packages containing features and additional tool libraries, e.g. [`ckeditor5-link`](https://github.com/ckeditor/ckeditor5-link).
 
-As mentioned above, it is possible that a single package falls into more than one logical category. However, it's recommended that each package served one role.
+It is recommended that each package is kept in a separate Git repository. The main Git repositories are described in the [Repositories](https://github.com/ckeditor/ckeditor5-design/wiki/Repositories) article and match official packages 1:1.
 
 ## The CKEditor Library
 
@@ -64,15 +61,15 @@ The main editor structure styling should be a part of the library as well.
 
 There is a good chance that the CKEditor UI Library will have its mobile variant which will include UI elements dedicated to mobile interfaces. This aspect will be better understood as soon as we conclude the design of CKEditor for Mobile.
 
-### Skins
+### Themes
 
-When it comes to skins, it is quite dependent on the UI library in use. Therefore, the entire concept of skins will be delivered by the UI library itself, which will define if and how skins can be managed.
+When it comes to themes, it is quite dependent on the UI library in use. Therefore, the entire concept of themes will be delivered by the UI library itself, which will define if and how themes can be managed.
 
-## Features
+## Feature Modules
 
-**(tl;dr) Plugins have the role of bringing features. In the first stage we may expect features dedicated to create good quality web content.**
+**(tl;dr) Features are modules bringing all kinds of editing functionality. In the first stage we may expect features dedicated to create good quality web content.**
 
-While we are in any case performing a significant review in terms of architecture and design of the project, plugins will keep the conceptual role they have in CKEditor 4: to bring features to CKEditor. In fact, the CKEditor Library alone has little use without plugins (and other building blocks of CKEditor, of course).
+While we are in any case performing a significant review in terms of architecture and design of the project, feature modules will keep the conceptual role of plugins in CKEditor 4: they will bring features to CKEditor. In fact, the CKEditor Library alone has little use without additional feature modules (and other building blocks of CKEditor, of course).
 
 Unlike we did when creating version 4, this time we’ll not port all available plugins to CKEditor 5. Especially in the way we did it, without touching their code too much, leaving it mostly "as is". Instead, we’ll analyse which features to port and review them from scratch, especially in terms of design.
 
@@ -92,7 +89,7 @@ In any case, let’s also keep in mind that still a good part of our users want 
 
 **(tl;dr) Implementations are the final products delivered to end-developers. We should expect current classic and inline editors to be available, along with new solutions. There must be cross-compatibility for data produced with different implementations on the same configurations/systems.**
 
-Implementations represent the final product of the entire CKEditor project. They make use of the previously described building blocks (CKEditor Library, UI and plugins), bringing to light the editing solutions to be used by developers inside their applications.
+Implementations represent the final product of the entire CKEditor project. They make use of the previously described building blocks (CKEditor Library, UI and feature modules), bringing to light the editing solutions to be used by developers inside their applications.
 
 The following are some sample implementation solutions:
 
