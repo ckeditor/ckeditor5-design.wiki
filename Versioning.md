@@ -12,13 +12,13 @@ Note that the “marketing” format of version numbers can be different from th
 
 For example, SemVer versions 1.0.0 and 1.1.0-beta.1 could have their marketing names relatively “1” and “1.1 Beta 1”.
 
-## CKEditor 5 Components
+## CKEditor 5 Packages
 
-All sub-projects that support the development of [CKEditor 5 components](./Development-Repository#components) **follow SemVer rules strictly**. This is essential, considering that CKEditor 5 is based on npm for the resolution of dependencies between components.
+All sub-projects that support the development of [CKEditor 5 packages](./Development-Repository#packages) **follow SemVer rules strictly**. This is essential, considering that CKEditor 5 is based on npm for the resolution of dependencies between packages.
 
 ## CKEditor 5 Releases
 
-Releases of CKEditor 5 are basically builds made out of several components, each one having its own version number. Therefore the CKEditor core team, which is responsible for periodic releases, apply a dedicated version number to each release, all of them start with the "5" major release number.
+Releases of CKEditor 5 are basically builds made out of several packages, each one having its own version number. Therefore the CKEditor core team, which is responsible for periodic releases, apply a dedicated version number to each release, all of them start with the "5" major release number.
 
 We still want to give some semantic value to release numbers, even if we're forcing the first part of them to be static. Additionally, we want to enable end-developers to use package managers, like Bower, to have CKEditor on their environments. Therefore, release numbers follow a SemVer-like scheme.
 
