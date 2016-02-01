@@ -1,4 +1,4 @@
-Unlike version 4, CKEditor 5 will not be made of a single codebase anymore. We can define logical separation into five different building blocks and physical separation of the code into [npm](http://npmjs.com) packages.
+Unlike version 4, CKEditor 5 will not be made of a single codebase anymore. The revised architecture has been divided twofold: logically into 5 building blocks and, at the same time, physically into multiple [npm](http://npmjs.com/) packages.
 
 Logically, the project consists of:
 
