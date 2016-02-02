@@ -1,4 +1,4 @@
-Unlike version 4, CKEditor 5 will not be made of a single codebase anymore. The revised architecture has been divided into several separate projects, each one fulfilling a different scope:
+Unlike version 4, CKEditor 5 will not be made of a single codebase anymore. The revised architecture has been divided into the following building blocks, each one fulfilling a different scope:
 
 * **CKEditor Library**: the heart of the project. A generic library for editing.
 * **CKEditor UI Library**: a reusable set of UI elements targeted to editing solutions.
