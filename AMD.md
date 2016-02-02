@@ -1,3 +1,7 @@
+Status: **Outdated**. Requires review.
+
+########
+
 CKEditor 5 code is based on AMD patterns and best practices.
 
 ## API
