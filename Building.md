@@ -69,3 +69,9 @@ A different scheme is used for paths from test files to the source code. Due to 
 ```javascript
 import Element from '/ckeditor5/core/treemodel/element.js';
 ```
+
+Similarly, when a test file needs to import some test util:
+
+```javascript
+import coreTestUtils from '/tests/core/_utils/utils.js';
+```
