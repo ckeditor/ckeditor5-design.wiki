@@ -9,10 +9,7 @@
 * [Task Runner](./Task-Runner)
 * [Building](./Building)
 * [Testing](./Testing)
-* [CKEditor 5 Development](https://github.com/ckeditor/ckeditor5) wiki:
-  * [Development Environment](https://github.com/ckeditor/ckeditor5/wiki/Development-Environment)
-  * [Development Workflow](https://github.com/ckeditor/ckeditor5/wiki/Development-Workflow)
-  * [News and Updates](https://github.com/ckeditor/ckeditor5/wiki/News-and-Updates)
+* [CKEditor 5 Development Wiki](https://github.com/ckeditor/ckeditor5/wiki) (external page)
 
 ### Design
 
