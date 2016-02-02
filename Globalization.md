@@ -62,15 +62,13 @@ The following is an example of the directory structure of language files:
     pt-br.js (Brazilian-Portuguese)        
 ```
 
-The following is an example of how the English language file could look like in `ckeditor5-core`:
+The following is an example of how the English language file could look like in `ckeditor5-core/lang/en.js`:
 
 ```
-CKEDITOR.define( 'lang/en', function() {
-	return {
-		ok: 'OK',
-		cancel: 'Cancel'
-	};
-} );
+export default {
+	ok: 'OK',
+	cancel: 'Cancel'
+};
 ```
 
 #### Default: English
