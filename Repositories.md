@@ -1,4 +1,4 @@
-This page describes main Git repositories in use for the CKEditor 5 development.
+As described in the [Architecture Overview](./Architecture-Overview) page, CKEditor 5 is split into multiple npm packages,  each kept in its own Git repository. This page describes main Git repositories in use for the CKEditor 5 development.
 
 ## [ckeditor5](https://github.com/ckeditor/ckeditor5)
 
