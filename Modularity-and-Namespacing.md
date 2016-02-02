@@ -1,6 +1,4 @@
-Status: **Working Draft**
-
-TODO: Conclude this documentation once [#6](https://github.com/ckeditor/v5-protos/issues/6) is closed.
+Status: **Outdated**. Requires review.
 
 ***
 
