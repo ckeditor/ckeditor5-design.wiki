@@ -26,7 +26,7 @@ In order to build the editor it's enough to run:
 gulp build
 ```
 
-Read more about [this workflow](https://github.com/ckeditor/ckeditor5/wiki/Development-Environment).
+Read more about [building CKEditor from source](https://github.com/ckeditor/ckeditor5/wiki/Development-Environment).
 
 #### Deduping Dependencies
 
