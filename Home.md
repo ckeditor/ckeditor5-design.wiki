@@ -7,6 +7,7 @@
 * [Files and Directories](./Files-and-Directories)
   * [File Naming](./File-Names)
 * [Task Runner](./Task-Runner)
+* [Building](./Building)
 * [Testing](./Testing)
 * [CKEditor 5 Development](https://github.com/ckeditor/ckeditor5) wiki:
   * [Development Environment](https://github.com/ckeditor/ckeditor5/wiki/Development-Environment)
