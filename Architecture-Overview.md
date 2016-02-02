@@ -19,6 +19,19 @@ The CKEditor 5 package names should be prefixed with `ckeditor5-*` and they shou
 
 It is recommended that each package is kept in a separate Git repository. The main Git repositories are described in the [Repositories](https://github.com/ckeditor/ckeditor5-design/wiki/Repositories) article and match official packages 1:1.
 
+### Plugins
+
+"Plugin" is a common name for JavaScript modules which extend the editor in some way. Those modules must export classes which inherit from the `Plugin` class. **Features, themes, creators are plugins**.
+
+In other words:
+
+* the project consists of multiple npm packages,
+* each package can contain multiple JavaScript modules,
+* some of these modules can be plugins,
+* each plugin is of one type: feature, theme, creator.
+
+Read more about [plugins](https://github.com/ckeditor/ckeditor5-design/wiki/Plugins).
+
 ## The CKEditor Library
 
 The CKEditor library is a general use API designed for building editing solutions inside browsers. It contains all the tools needed to create a stable and full-featured editing experience.
