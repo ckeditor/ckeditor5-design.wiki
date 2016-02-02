@@ -8,6 +8,9 @@
   * [File Naming](./File-Names)
 * [Task Runner](./Task-Runner)
 * [Testing](./Testing)
+* Development wiki:
+  * [Development Environment](https://github.com/ckeditor/ckeditor5/wiki/Development-Environment)
+  * [Development Workflow](https://github.com/ckeditor/ckeditor5/wiki/Development-Workflow)
 
 ### Design
 
