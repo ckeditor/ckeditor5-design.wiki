@@ -15,7 +15,7 @@ The common scenarios are:
 In this scenario the developer:
 
 1. clones the [ckeditor5](https://github.com/ckeditor/ckeditor5) repository,
-1. installs CKEditor packages by modifying the `package.json` file or running `npm install ckeditor5-<pkg-name>`.
+1. installs CKEditor packages by modifying the `package.json` file or running `npm install ckeditor5-<package-name>`.
 1. runs `npm install` to install all dependencies.
 
 This means that all CKEditor 5 packages and their dependencies (including other CKEditor 5 packages) will be available in the `ckeditor5/node_modules/` directory.
@@ -34,14 +34,28 @@ This scenario makes also validating the conflicts between dependency versions ha
 
 ### Integrating CKEditor into Another Project
 
-In this scenario the developer works on a project which needs to include CKEditor. This developer will:
+In this scenario the developer works on a project which needs to include CKEditor. This developer:
 
-1. Add ckeditor5 and required ckeditor5-* packages to his/her `package.json` (in `dependencies` section).
+1. Added ckeditor5 and required ckeditor5-* packages to his/her `package.json` (in `dependencies` section).
 2. Run `npm install`.
 3. Run the builder available in the ckeditor5 package (this can be done by running `gulp --cwd node_modules/ckeditor5/ build` or adding CKEditor's build task to the developer project's `gulpfile.js`; we can also expose other ways to run the builder in the future).
 
-In this case the builder must take CKEditor 5 packages from the ckeditor5's parent directory. If the structure wasn't fully deduped it means that threre was a version conflict.
+The builder must now take CKEditor 5 packages from the ckeditor5's parent directory. If the structure wasn't fully deduped it means that there was a version conflict.
 
-## Building Result
+## Build Result
 
+The directory structure of the build is highly simplified comparing to the initial state. The build is put in the `dist/<format>/` directory where `format` is one of supported module system name – `amd` ([AMD](http://requirejs.org/docs/whyamd.html)), `cjs` ([CommonJS](http://wiki.commonjs.org/wiki/Modules/1.1)) or `esnext` ([ES6 modules](http://exploringjs.com/es6/ch_modules.html)).
 
+Inside the build directory the following structure is created:
+
+* `ckeditor.js` – the API entry point ([ckeditor5/ckeditor.js](https://github.com/ckeditor/ckeditor5/blob/master/ckeditor.js))
+* `ckeditor5/`
+  * `*.*` – files from `ckeditor5/src/*.*`
+  * `<package-name>/*` – files from the `ckeditor5-<package-name>/src/*` package
+* `tests/`
+  * `*.*` – files from `ckeditor5/tests/*.*`
+  * `<package-name>/*` – files from the `ckeditor5-<package-name>/tests/*` package
+
+### Module Paths
+
+TODO 
