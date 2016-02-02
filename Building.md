@@ -58,4 +58,14 @@ Inside the build directory the following structure is created:
 
 ### Module Paths
 
-TODO 
+The directory structure of a build reflects relative paths between JavaScript modules kept in these files. For instance, if a module kept in `ckeditor5/link/link.js` wanted to import `ckeditor5/core/treemodel/element.js` it would need to use the following import statement:
+
+```javascript
+import Element from '../core/treemodel/element.js';
+```
+
+A different scheme is used for paths from test files to the source code. Due to Bender.js way of serving files (the paths may change on a specific occasions - e.g. when running a job) the test files must use absolute paths starting from the build directory. E.g.: 
+
+```javascript
+import Element from '/ckeditor5/core/treemodel/element.js';
+```
