@@ -20,6 +20,14 @@ In this scenario the developer:
 
 This means that all CKEditor 5 packages and their dependencies (including other CKEditor 5 packages) will be available in the `ckeditor5/node_modules/` directory.
 
+In order to build the editor it's enough to run:
+
+```
+gulp build
+```
+
+Read more about [this workflow](https://github.com/ckeditor/ckeditor5/wiki/Development-Environment).
+
 #### Deduping Dependencies
 
 Prior to version 3 npm would create a deep structure where dependency's dependencies are located inside its own directory. E.g. if ckeditor5-link required ckeditor5-attribute-style, we would have `ckeditor5/node_modules/ckeditor5-link/node_modules/ckeditor5-attribute-style`. The process of flattening the tree is called *deduping* and since version 3 npm dedupes packages automatically.
@@ -31,6 +39,8 @@ However, if there's a conflict between dependency versions (e.g. ckeditor5-link 
 In this scenario the developer cloned the [ckeditor5](https://github.com/ckeditor/ckeditor5) repository and then switched one or more CKEditor 5 packages to the [development mode](https://github.com/ckeditor/ckeditor5/wiki/Development-Workflow#package-development-mode). This means that those packages will contain their own dependencies, because those cannot be deduped. Hence, the builder must in this case look for all the packages one level deeper in the directory structure.
 
 This scenario makes also validating the conflicts between dependency versions harder as simply checking if the tree was fully deduped isn't enough.
+
+Read more about the [development workflow](https://github.com/ckeditor/ckeditor5/wiki/Development-Workflow).
 
 ### Integrating CKEditor into Another Project
 
