@@ -1,6 +1,4 @@
-Unlike version 4, CKEditor 5 will not be made of a single codebase anymore. The revised architecture has been divided twofold: logically into 5 building blocks and, at the same time, physically into multiple [npm](http://npmjs.com/) packages.
-
-Logically, the project consists of:
+Unlike version 4, CKEditor 5 will not be made of a single codebase anymore. The revised architecture has been divided into several separate projects, each one fulfilling a different scope:
 
 * **CKEditor Library**: the heart of the project. A generic library for editing.
 * **CKEditor UI Library**: a reusable set of UI elements targeted to editing solutions.
@@ -88,17 +86,17 @@ In any case, let’s also keep in mind that still a good part of our users want 
 
 ## Creators
 
-The creators are pieces of code which can be used by developer to quickly bootstrap a specific kind of an editor. For instance, [ckeditor5-creator-classic](https://github.com/ckeditor/ckeditor5-creator-classic) will create an editor with a static toolbar and iframed editable below it. It will use existing building blocks and glue them together in a ready-to-use package.
+The creators are pieces of code which can be used by developer to quickly bootstrap a specific kind of an editor. For example, the [ckeditor5-creator-classic](https://github.com/ckeditor/ckeditor5-creator-classic) will create an editor with a static toolbar and editable inside and iframe. It will use existing building blocks and glue them together.
 
 ## Implementations
 
 **(tl;dr) Implementations are the final products delivered to end-developers, an extension to CKEditor 4 presets. Implementations use previously described building blocks to created ready-to-use solutions. There must be cross-compatibility for data produced with different implementations on the same configurations/systems.**
 
-Implementations represent the final product of the entire CKEditor project. They make use of the previously described building blocks (CKEditor Library, UI, creators and feature modules), bringing to light the editing solutions to be used by developers inside their applications. While creators define only how the editor is built, the implementations define also the set of editing and UI features which should be loaded.
+Implementations represent the final product of the entire CKEditor project. They make use of the previously described building blocks (The CKEditor Core Library, UI Library, Creators and Feature Modules), bringing to light the editing solutions to be used by developers inside their applications.
 
 The following are some sample implementation solutions:
 
- * The normal editing box we offer today (classic editor with the standard preset).
+ * The normal editing box we offer today (classic editor).
  * Floating toolbar for inline editing (inline editor).
  * One line field editing.
  * Top toolbar for whole page editing.
