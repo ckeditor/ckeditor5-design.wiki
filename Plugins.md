@@ -1,4 +1,6 @@
-While many modules (e.g. the core library) bring the infrastructure to create and manage editors, plugins add visual and interactive features to them. Currently there are the following types of plugins: **features, themes and creators**. Read more about them in the [Architecture Overview](./Architecture-Overview).
+The [packages](./Packages) gives the physical infrastructure for organizing the files, installing and updating the code and resolving dependencies. The JavaScript modules kept in those packages are the building blocks of the editor.
+
+While many modules (e.g. from the core library) bring the infrastructure to create and manage editors, plugins add visual and interactive features to them. Currently there are the following types of plugins: **features, themes and creators**. Read more about them in the [Architecture Overview](./Architecture-Overview).
 
 In terms of the code plugins are JavaScript modules which export classes inheriting from the `Plugin` class. They can feature asynchronous initialization and can require other plugins to be initialized before them. Loading and initialization of the plugins is handled by the `PluginCollection`.
 
