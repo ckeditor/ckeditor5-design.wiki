@@ -14,6 +14,7 @@
 
 * [Introduction](./Introduction)
 * [Architecture Overview](./Architecture-Overview)
+  * [Packages](./Packages)
   * [Plugins](./Plugins)
   * [Implementations](./Implementations)
 * [Browser Compatibility](./Browser-Compatibility)
