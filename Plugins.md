@@ -51,6 +51,8 @@ CKEDITOR.create( '#editor', {
 
 As you can see `config.creator` and `config.features` accept simplified plugin paths. They are resolved by the `PluginCollection.getPluginPath()` method to real paths.
 
+**Note:** It's also possible to initialize plugins by providing their classes (constructors) what may be useful in certain use cases. See [ckeditor/ckeditor5-core#175](https://github.com/ckeditor/ckeditor5-core/issues/175).
+
 ### Initialization Order
 
 CKEditor guarantees that plugins are initialized in their dependency order. In the below example, let's suppose that `A` depends on `X` (not in the configuration) and `B` depends on `C`. In such case, the plugins will be initialized in this order: `X`, `A`, `C`, `B`, `D`, `E`.
