@@ -117,6 +117,8 @@ editor.plugins.get( 'image/baseimage' ); // -> null
 
 The reason why this plugin isn't available by its path is that the plugin was initialized as a dependency of the `CaptionedImage` plugin and dependencies are defined as plugin classes.
 
+**Note**: If you wonder why plugins have no names and are identified by their constructors read [ckeditor/ckeditor5-design#121](https://github.com/ckeditor/ckeditor5-design/issues/121).
+
 ## Dependencies
 
 Let's see how the `CaptionedImage` plugin would be implemented. In order to work it requires the `BaseImage` plugin to be initialized before it.
@@ -147,15 +149,3 @@ export default class CaptionedImage extends Feature {
 	}
 }
 ```
-
-### Why Not Naming Plugins?
-
-In order to bundle a CKEditor build (create a single file distribution) the bundler must be able to analyze dependencies between plugins. The developer will only define, for example, that the bundle should contain the 'image/captionedimage', 'link' and 'creator-classic/classic' plugins, so the bundler must find the rest.
-
-In the ES 6 modules system, dependencies between modules (and remember – plugin is simply a module) are resolved by `import` statements. You can run any bundler on the code shown in the [Dependencies](#dependencies) chapter and tools like [Rollup](https://github.com/rollup/rollup) or [r.js](http://requirejs.org/docs/optimization.html) (when bundling an AMD build of that code) will easily find out that the `CaptionedImage` plugin requires also two other modules.
-
-We could name the plugins and define dependencies using those names (actually – paths, because the plugin loader needs paths), but that would mean that you're no longer able to apply the bundler of your choice, because only the official CKEditor bundler would know how to read the dependencies.
-
-The alternative could be to use the names, but resolve them on the [build step](./Building) and automatically transform them into the current format. This would also allow using any bundler and plugins could always be retrieved by their names, but is definitely a much more complicated solution to code. But most importantly, that wouldn't be much of a difference.
-
-The rule is simple – when you initialize the editor, you know which plugins you load so you can access them by the names you used. However, you don't know their dependencies, so you should not try to access them. On the other hand, when you're a plugin developer, you need to import your plugin's dependencies anyway, so then you alway have the keys to the plugin collection.
