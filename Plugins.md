@@ -1,8 +1,12 @@
-The [packages](./Packages) gives the physical infrastructure for organizing the files, installing and updating the code and resolving dependencies. The JavaScript modules kept in those packages are the building blocks of the editor.
+Before talking about plugins, let's first have a clear point about "packages", to avoid confusion.
 
-While many modules (e.g. from the core library) bring the infrastructure to create and manage editors, plugins add visual and interactive features to them. Currently there are the following types of plugins: **features, themes and creators**. Read more about them in the [Architecture Overview](./Architecture-Overview).
+[Packages](./Packages) give the physical infrastructure for organizing files, installing and updating code and resolving dependencies. The JavaScript modules kept in such packages are the building blocks of CKEditor.
 
-In terms of the code plugins are JavaScript modules which export classes inheriting from the `Plugin` class. They can feature asynchronous initialization and can require other plugins to be initialized before them. Loading and initialization of the plugins is handled by the `PluginCollection`.
+Packages generally include JavaScript modules. Many modules (e.g. from the core library) bring the infrastructure to create and manage editors. Plugins, in the other hand, are modules that add visual and interactive features to them. 
+
+Currently there are the following types of plugins: **features, themes and creators**. Read more about them in the [Architecture Overview](./Architecture-Overview).
+
+In terms of the code plugins are JavaScript modules which export classes inheriting from the `Plugin` class. They can feature asynchronous initialization and can require other plugins to be initialized before them. Loading and initialization of plugins is handled by the editor during its bootstrap.
 
 A simple plugin could look like this:
 
@@ -31,7 +35,7 @@ Thanks to the fact that features, creators and themes implement the same concept
 
 ## Plugin Initialization
 
-Plugins are initialized by the editor upon its creation. Each editor may have a different set of plugins enabled. The API makes it possible to load and initialize plugins on demand but that's not an officially supported practice (yet – because it may be interesting enhancement in the future).
+Plugins are initialized by the editor upon its creation. Each editor may have a different set of plugins enabled. The API makes it possible to load and initialize plugins on demand but that's not an officially supported practice (yet, because it may be an interesting enhancement in the future).
 
 Each plugin module returns a class which is then instantiated for each editor using it. Following that, the `init()` method of the plugin instance is called.
 
@@ -111,7 +115,7 @@ However, if the `CaptionedImage` plugin requires the plugin located in `ckeditor
 editor.plugins.get( 'image/baseimage' ); // -> null
 ```
 
-The reason why this plugin isn't available by its path is that the plugin was initilized as a dependency of the `CaptionedImage` plugin and dependencies are defined as plugin classes.
+The reason why this plugin isn't available by its path is that the plugin was initialized as a dependency of the `CaptionedImage` plugin and dependencies are defined as plugin classes.
 
 ## Dependencies
 
@@ -144,11 +148,11 @@ export default class CaptionedImage extends Feature {
 }
 ```
 
-### Why Not Naming the Plugins?
+### Why Not Naming Plugins?
 
-In order to bundle a CKEditor build (create a single file distribution) the bundler must be able to analyze dependencies between plugins. The developer will only define that the bundle should contain the 'image/captionedimage', 'link' and 'creator-classic/classic' plugins, so the bundler must find the rest.
+In order to bundle a CKEditor build (create a single file distribution) the bundler must be able to analyze dependencies between plugins. The developer will only define, for example, that the bundle should contain the 'image/captionedimage', 'link' and 'creator-classic/classic' plugins, so the bundler must find the rest.
 
-In ES 6 modules system, dependencies between modules (and remember – plugin is simply a module) are resolved by `import` statements. You can run any bundler on the code shown in the [Dependencies](#dependencies) chapter and tools like [Rollup](https://github.com/rollup/rollup) or [r.js](http://requirejs.org/docs/optimization.html) (when bundling an AMD build of that code) will easily find out that the `CaptionedImage` plugin requires also two other modules.
+In the ES 6 modules system, dependencies between modules (and remember – plugin is simply a module) are resolved by `import` statements. You can run any bundler on the code shown in the [Dependencies](#dependencies) chapter and tools like [Rollup](https://github.com/rollup/rollup) or [r.js](http://requirejs.org/docs/optimization.html) (when bundling an AMD build of that code) will easily find out that the `CaptionedImage` plugin requires also two other modules.
 
 We could name the plugins and define dependencies using those names (actually – paths, because the plugin loader needs paths), but that would mean that you're no longer able to apply the bundler of your choice, because only the official CKEditor bundler would know how to read the dependencies.
 
