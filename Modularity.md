@@ -1,9 +1,9 @@
 The CKEditor 5 architecture is based on an important aspect – **modularity**.
 
-Previous versions of CKEditor were based on a custom plugin system. It allowed to create an extensible infrastructure, it wasn't however sufficient for creating a reusable components and distributing them in a convenient manner.
+Previous versions of CKEditor were based on a custom plugin system. It allowed to create an extensible infrastructure, it wasn't however sufficient for creating reusable components and distributing them in a convenient manner.
 
-* Plugin was the "distributable entity".
-* Plugin could contain only one JavaScript file (actually – it could contain more, but there was no easy way to load them), what forced creating heavy plugin files and made reusing components harder.
+* Plugins were "distributable entities".
+* Plugins could contain only one JavaScript file (actually, they could contain more, but there was no easy way to load them), what forced creating heavy plugin files and made reusing components harder.
 * Lack of proper modularity didn't allow to produce highly optimized builds.
 
 CKEditor 5 is meant to fix this situation.
