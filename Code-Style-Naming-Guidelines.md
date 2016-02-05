@@ -83,7 +83,8 @@ this.id;
 
 ### Acronyms and proper names
 
-Acronyms and, partially, proper names are naturally written in uppercase. This may stand against code style rules described above - especially when there is a need to include acronym or proper name in variable or class name. In such case, one should follow these rules:
+Acronyms and, partially, proper names are naturally written in uppercase. This may stand against code style rules described above – especially when there is a need to include acronym or proper name in variable or class name. In such case, one should follow these rules:
+
 * acronyms:
  * all lowercase if at the beginning of the variable name: `let domError`
  * default camel case at the beginning of the class name: `class DomError`
@@ -92,3 +93,5 @@ Acronyms and, partially, proper names are naturally written in uppercase. This m
  * all lowercase if at the beginning of the variable: `let ckeditorError`
  * original case if at the beginning of the class name: `class CKEditorError`
  * original case inside variable / class name: `function getCKEditorError()`
+
+However, two letter acronyms and proper names (if originally written uppercase) should be uppercase. So e.g. `getUI` (not `getUi`).
