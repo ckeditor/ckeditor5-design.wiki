@@ -351,7 +351,7 @@ Additional rules apply to private properties:
 
 Example:
 
-```
+```js
 class Foo {
 	/**
 	 * The constructor (public, as its visibility isn't defined).
