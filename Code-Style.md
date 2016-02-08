@@ -341,12 +341,12 @@ foo();
 
 ### Visibility Levels
 
-Each class property (including methods, symbols, getters/setters) can be public, protected or private. The default visibility is public, so there's no need (hence it's recommended to not do this) to document public properties.
+Each class property (including methods, symbols, getters/setters) can be public, protected or private. The default visibility is public, so you shouldn't (because there's no need) document that a property is public.
 
 Additional rules apply to private properties:
 
-* if a property isn't a private variable (e.g. a private function) its name should be prefixed with an underscore,
-* private property doesn't have to be added to class prototype (but then it should be documented using `//` comments),
+* names of private properties which are exposed in a class prototype (or in any other way) should be prefixed with an underscore,
+* when documenting a private variable which isn't added to a class prototype (or exposed in any other way) then `//` comments should be used,
 * symbol property (e.g. `this[ Symbol( 'symbolName' ) ]`) should be documented as `@property {Type} _symbolName`. 
 
 Example:
