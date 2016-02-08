@@ -9,7 +9,7 @@
 [Strings](#strings)<br>
 [Enumerables](#enumerables)<br>
 [Comments](#comments)<br>
-[Privates](#privates)<br>
+[Visibility Levels](#visibility-levels) (public, protected and private)<br>
 [Getters](#getters)<br>
 [Order Within Class Definition](#order-within-class-definition)
 
@@ -339,32 +339,75 @@ foo();
 
 ***
 
-### Privates
+### Visibility Levels
 
-Private properties and methods publicly exposed in the API are welcome. This makes it possible to write tests for such parts of the code.
+Each class property (including methods, symbols, getters/setters) can be public, protected or private. The default visibility is public, so there's no need (hence it's recommended to not do this) to document public properties.
 
-Privates must be **prefixed with underscore** and **documented as `@private`**. For example:
+Additional rules apply to private properties:
 
-```js
-/**
- * Description of the private property.
- *
- * @private
- * @property {Boolean}
- */
-this._privateProperty = true;
+* their names should be prefixed with an underscore,
+* they don't have to be added to class prototypes (but then they should be documented using `//` comments),
+* symbol properties (e.g. `this[ Symbol( 'symbolName' ) ]`) should be documented as `@property {Type} _symbolName`. 
 
-/**
- * Description of the private method.
- *
- * @private
- */
-_myPrivateMethod: function() {
-	...
+Example:
+
+```
+class Foo {
+	/**
+	 * The constructor (public, as its visibility isn't defined).
+	 */
+	constructor() {
+		/**
+		 * Public property.
+		 */
+		this.foo = 1;
+
+		/**
+		 * Protected property.
+		 *
+		 * @protected
+		 */
+		this.bar = 1;
+
+		/**
+		 * @private
+		 * @property {Number} _bom
+		 */
+		this[ Symbol( 'bom' ) ] = 1;
+	}
+
+	/**
+	 * @private
+	 */
+	_somePrivateMethod() {}
+}
+
+// Some private helper.
+//
+// @private
+// @returns {Number}
+function doSomething() {
+	return 1;
 }
 ```
 
-Privates should be used by local code only and are not guaranteed for backwards compatibility or to even exist on future versions. Therefore cross-code usage is not recommended.
+#### Accessibility 
+
+Properties accessibility:
+
+```
+             | Class | Package | Subclass | World
+——————————————————————————————————————————————————
+@public      |   y   |    y    |    y     |   y
+——————————————————————————————————————————————————
+@protected   |   y   |    y    |    y     |   n
+——————————————————————————————————————————————————
+@private     |   y   |    n    |    n     |   n
+```
+
+(y – accessible, n – not accessible)
+
+For instance, a protected property is accessible from its own class in which it was defined, its whole [package](./Packages) and from its subclasses (even if not in the same package).
 
 ***
 
