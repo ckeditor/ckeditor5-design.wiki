@@ -345,9 +345,9 @@ Each class property (including methods, symbols, getters/setters) can be public,
 
 Additional rules apply to private properties:
 
-* their names should be prefixed with an underscore,
-* they don't have to be added to class prototypes (but then they should be documented using `//` comments),
-* symbol properties (e.g. `this[ Symbol( 'symbolName' ) ]`) should be documented as `@property {Type} _symbolName`. 
+* if a property isn't a private variable (e.g. a private function) its name should be prefixed with an underscore,
+* private property doesn't have to be added to class prototype (but then it should be documented using `//` comments),
+* symbol property (e.g. `this[ Symbol( 'symbolName' ) ]`) should be documented as `@property {Type} _symbolName`. 
 
 Example:
 
