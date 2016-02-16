@@ -80,3 +80,14 @@ The first 2 methods should satisfy many scenarios when a CKEditor is integrated 
 
 * Either this package is implemented already in an AMD or similar format, so matching the environment of the web page. In this case the module being developed will be using a named dependencies. However, such module will be usable only in this certain environment.
 * Or the web page should be able to switch between a production and source version of CKEditor (and the package being developed). This case unfortunately is very tricky due to the need to create a mapping between named modules and their paths. We weren't able to achieve such results with [Require.JS](http://requirejs.org) (most popular AMD loader) without overriding a [non-public method](https://github.com/jrburke/requirejs/wiki/Fine-grained-URL-control). However, it seems to be doable.
+
+### Optimized Bundles
+
+Generally speaking, the less unused code in the bundle the better. This should happen on multiple layers:
+
+* The developer should not include [packages](./Packages) and [features](./Plugins) which are not necessary.
+* The bundler should not include modules which are not used by the configuration of features provided by the developer.
+
+We hope (and aim for) that the current approach to [building](./Building) will allow to use any code bundler (such as [Rollup](http://rollupjs.org/) or [Webpack](https://webpack.github.io/). This means that the bundling step must not require any special logic and the bundler should be able to resolve automatically which modules are necessary for the given "entry-points" (such as `ckeditor.js` and chosen features, theme, etc.).
+
+The above means that we need to avoid creating any indirect, magical dependencies or indexes of modules (modules importing other modules but not using them). If some module is necessary, the modules which require it should clearly import it and they should not import any other modules. This rule will definitely affect some design choices, pushing more responsibilities to the builder.
