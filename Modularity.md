@@ -54,8 +54,8 @@ By concatenating multiple JS files we lose the information about paths, hence an
 
 This means that for bundling we need to introduce named modules. The directory structure created during the building process was defined to best reflect the namespaces in such a bundle. For instance, we can imagine that a bundle for AMD will include such modules:
 
-* 'ckeditor' -> 'dist/amd/ckeditor.js'
-* 'ckeditor5/core/editor' -> 'dist/amd/ckeditor5/core/editor.js'
+* `ckeditor` -> `dist/amd/ckeditor.js`
+* `ckeditor5/core/editor` -> `dist/amd/ckeditor5/core/editor.js`
 * etc...
 
 To use such a bundle you will only need to include it using a `<script>` tag and then import the modules:
