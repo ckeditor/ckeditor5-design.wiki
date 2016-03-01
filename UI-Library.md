@@ -106,23 +106,16 @@ export default class BoldFeature extends Feature {
 
 There are some topics which haven't yet been taken into consideration and may change the architecture of the UI libraries.
 
-### 3rd Party UI Components
+### Third-party UI Components
 
 The default UI library won't define all possible UI components, therefore feature authors may implement their own components. Do we want to make them part of the UI library (what could be done by the builder based on package names) to make them overridable in the same way as other components are? (To make it clear – features would import these components from `ckeditor5/ui/` directory, just like all other components).
 
 While the idea sounds OK it would create a tough situation for the builder which would need to decide in what order those additional components need to be copied to the `ckeditor5/ui/` directory.
+
+Read more in [the following discussion](https://github.com/ckeditor/ckeditor5-design/issues/133#issuecomment-190781675).
 
 ### Defining Features' UI Dependencies in a JSON file
 
 Currently features must import the UI components they use directly to mark that those components are required (which is necessary for code loading and the [bundler](./Modularity#bundling)). That meant that the decision which UI library is used needs to be done on [building step](./Building) which simplifies many things, but sets some limitations as well.
 
 Defining features' UI component dependencies in the `package.json` (together with assets, which most likely will be defined there) might be done on a higher level as a map feature => component name. This would decouple a feature from the path to UI component, so that could be resolved dynamically which is more flexible. Such solution would require special preparation for the bundling step as well as for running code in the development environment.
-
-### Directory Structures
-
-So far the components are kept in their own directories (e.g. `button/buttonview.js`). Is it necessary? So far most components will define just the view class so grouping those files seems to be unnecessary. However, if assets such as component SCSS files will be placed in the same directories, then grouping could be reasonable. This is unlikely though, so we can consider switching to:
-
-* `src/buttonview.js`
-* `src/buttonmodel.js`
-* `src/toolbarview.js`
-* ...
