@@ -20,6 +20,7 @@
 * [Browser Compatibility](./Browser-Compatibility)
 * [Modularity](./Modularity)
 * [Asynchrony and Promises](./Asynchrony-and-Promises)
+* [UI Library](./UI-Library)
 * [MVC](./MVC)
 * [Configuration](./Configuration)
 * [Globalization](./Globalization)
