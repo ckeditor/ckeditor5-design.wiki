@@ -346,7 +346,7 @@ Each class property (including methods, symbols, getters/setters) can be public,
 
 Additional rules apply to private properties:
 
-* names of private properties which are exposed in a class prototype (or in any other way) should be prefixed with an underscore,
+* names of private and protected properties which are exposed in a class prototype (or in any other way) should be prefixed with an underscore,
 * when documenting a private variable which isn't added to a class prototype (or exposed in any other way) then `//` comments should be used,
 * symbol property (e.g. `this[ Symbol( 'symbolName' ) ]`) should be documented as `@property {Type} _symbolName`. 
 
@@ -368,7 +368,7 @@ class Foo {
 		 *
 		 * @protected
 		 */
-		this.bar = 1;
+		this._bar = 1;
 
 		/**
 		 * @private
@@ -441,12 +441,14 @@ Getter should feel like a natural property. There are several rules you have to 
 Within class definition the methods and properties should be ordered as follows:
 
 1. constructor,
-2. gettters/setters,
-3. iterators,
-4. public instance methods,
-5. public static methods,
-6. private/protected instance methods,
-7. private/protected static methods.
+1. gettters/setters,
+1. iterators,
+1. public instance methods,
+1. public static methods,
+1. protected instance methods,
+1. protected static methods,
+1. private instance methods,
+1. private static methods.
 
 Order within each group is left for the implementor. 
 
