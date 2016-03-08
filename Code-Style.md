@@ -11,7 +11,8 @@
 [Comments](#comments)<br>
 [Visibility Levels](#visibility-levels) (public, protected and private)<br>
 [Getters](#getters)<br>
-[Order Within Class Definition](#order-within-class-definition)
+[Order Within Class Definition](#order-within-class-definition)<br>
+[Tests](#tests)
 
 ***
 
@@ -448,3 +449,21 @@ Within class definition the methods and properties should be ordered as follows:
 7. private/protected static methods.
 
 Order within each group is left for the implementor. 
+
+***
+
+### Tests
+
+There are some special rules for tests.
+
+The outer most `describe()` calls should create meaningful groups, so when all tests are run together a failing TC can be identified within the code base. For example:
+
+```js
+describe( 'Editor', () => {
+	describe( 'constructor', () => {
+		it( ... );
+	} );
+
+	...
+} );
+```
