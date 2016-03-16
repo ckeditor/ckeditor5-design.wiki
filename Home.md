@@ -17,6 +17,7 @@
   * [Packages](./Packages)
   * [Plugins](./Plugins)
   * [Implementations](./Implementations)
+* [Project Dictionary](./Project-Dictionary)
 * [Browser Compatibility](./Browser-Compatibility)
 * [Modularity](./Modularity)
 * [Asynchrony and Promises](./Asynchrony-and-Promises)
