@@ -95,3 +95,57 @@ Acronyms and, partially, proper names are naturally written in uppercase. This m
  * original case inside variable / class name: `function getCKEditorError()`
 
 However, two letter acronyms and proper names (if originally written uppercase) should be uppercase. So e.g. `getUI` (not `getUi`).
+
+### CSS Classes
+
+CSS class naming pattern is based on [BEM](https://en.bem.info/) methodology and code-style. All names are in lowercase with optional dash (`-`) between the words.
+
+Top–level building **blocks** begin with mandatory `ck-` prefix:
+
+```CSS
+.ck-dialog
+.ck-toolbar
+.ck-dropdown-menu
+```
+
+**Elements** belonging to the block namespace are delimited by double underscore (`__`):
+
+```CSS
+.ck-dialog__header
+.ck-toolbar__group
+.ck-dropdown-menu__button-collapser
+```
+
+**Modifiers** are delimited by a single underscore (`_`). Key-value modifiers
+follow `block-or-element_key_value` naming pattern:
+
+```CSS
+/* Block modifier */
+.ck-dialog_hidden
+/* Element modifier */
+.ck-toolbar__group_collapsed
+/* Block modifier as key_value  */
+.ck-dropdown-menu_theme_some-theme
+```
+
+In HTML:
+
+```html
+<div class="ck-reset_all ck-dialog ck-dialog_theme_lark ck-dialog_visible">
+    <div class="ck-dialog__top ck-dialog__top_small">
+        <h1 class="ck-dialog__top-title">Title of the dialog</h1>
+        ...
+    </div>
+    ...
+</div>
+```
+
+### ID attributes
+
+HTML ID attribute naming pattern follows [Properties and Variables](#properties-and-variables) naming guidelines. Each ID must begin with `ck` prefix:
+
+```html
+<div id="ck">...</div>
+<div id="ckUniqueDiv">...</div>
+<div id="ckAVeryLongUniqueIdentifier">...</div>
+```
