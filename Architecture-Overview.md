@@ -10,8 +10,10 @@ At the same time, the project will also be split physically into multiple [npm](
 
 The CKEditor 5 package names should be prefixed with `ckeditor5-*` and they should fall into one of the below categories:
 
-* [__ckeditor5__](https://github.com/ckeditor/ckeditor5) – the main CKEditor 5 package.
-* [__ckeditor5-core__](https://github.com/ckeditor/ckeditor5-core) – the CKEditor 5 API.
+* [__ckeditor5__](https://github.com/ckeditor/ckeditor5) – the main CKEditor 5 package (called "the core").
+* [__ckeditor5-engine__](https://github.com/ckeditor/ckeditor5-engine) – the CKEditor 5 editing engine.
+* [__ckeditor5-utils__](https://github.com/ckeditor/ckeditor5-utils) – the CKEditor 5 utils.
+* [__ckeditor5-ui__](https://github.com/ckeditor/ckeditor5-ui) – the CKEditor 5 UI framework.
 * __ckeditor5-ui-*__ – packages implementing the UI library (called also UI components), e.g. the default UI library – [ckeditor5-ui-default](https://github.com/ckeditor/ckeditor5-ui-default).
 * __ckeditor5-theme-*__ – packages containing themes, e.g. the ckeditor5-theme-base theme.
 * __ckeditor5-creator-*__ – packages containing creators, e.g [ckeditor5-creator-classic](https://github.com/ckeditor/ckeditor5-creator-classic) and [ckeditor5-creator-inline](https://github.com/ckeditor/ckeditor5-creator-inline).
@@ -41,7 +43,7 @@ The library is made of the following main building blocks:
  * **Core**: the basic elements of the API.
  * **Editing**: the elements that enable and control the editing experience.
  * **Data**: data input, output, manipulation and filtering.
- * **Tools**: generic API tools.
+ * **Utils**: generic API utils.
  * **Bindings**: integration with external code and everything about gluing things together into editing implementations.
 
 **Important note**: While being a generic solution, the CKEditor Library is designed and optimized for CKEditor implementations, so third-party requirements may not be taken into consideration.
