@@ -142,10 +142,10 @@ In HTML:
 
 ### ID attributes
 
-HTML ID attribute naming pattern follows [Properties and Variables](#properties-and-variables) naming guidelines. Each ID must begin with `ck` prefix:
+HTML ID attribute naming pattern follows [CSS Classes](#css-classes) naming guidelines. Each ID must begin with `ck-` prefix and consist of dash–separated (`-`) words in lowercase:
 
 ```html
 <div id="ck">...</div>
-<div id="ckUniqueDiv">...</div>
-<div id="ckAVeryLongUniqueIdentifier">...</div>
+<div id="ck-unique-div">...</div>
+<div id="ck-a-very-long-unique-identifier">...</div>
 ```
