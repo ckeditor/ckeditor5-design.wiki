@@ -5,7 +5,7 @@
 * Batch – a group of document changes which make for a single undo step.
 * Command – a way to manipulate editor’s contents and / or state. Binds together some kind of action and information about its current state. The Command action is available in every part of code. Can be disabled or enabled by other parts of code.
 * Converter – if not specified, specific function which convert defined part of the Model to View or View to Model. Specified converters may handle conversions between other structures, see DOM Converter.
-* Conversion Controller
+* Conversion Controller –
 * Creator – a special kind of a Plugin which creates, controls and destroys the main components of the Editor. It defines how the Editor UI and pipelines (e.g. Data Pipeline and Editing Pipeline) are created, how the editor replaces existing DOM elements, the tear down process, etc.
 * Data – Editor’s input/output data, it can be in various formats depending on the editor configuration.
 * Data Controller (also called Data Pipeline) – controls the whole pipeline needed to transform model to the data format or back. See also Editing Controller.
