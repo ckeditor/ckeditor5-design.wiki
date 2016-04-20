@@ -88,6 +88,6 @@ Generally speaking, the less unused code in the bundle the better. This should h
 * The developer should not include [packages](./Packages) and [features](./Plugins) which are not necessary.
 * The bundler should not include modules which are not used by the configuration of features provided by the developer.
 
-We hope (and aim for) that the current approach to [building](./Building) will allow to use any code bundler (such as [Rollup](http://rollupjs.org/) or [Webpack](https://webpack.github.io/). This means that the bundling step must not require any special logic and the bundler should be able to resolve automatically which modules are necessary for the given "entry-points" (such as `ckeditor.js` and chosen features, theme, etc.).
+We hope (and aim for) that the current approach to [building](./Building) will allow to use any code bundler (such as [Rollup](http://rollupjs.org/) or [Webpack](https://webpack.github.io/)). This means that the bundling step must not require any special logic and the bundler should be able to resolve automatically which modules are necessary for the given "entry-points" (such as `ckeditor.js` and chosen features, theme, etc.).
 
 The above means that we need to avoid creating any indirect, magical dependencies or indexes of modules (modules importing other modules but not using them). If some module is necessary, the modules which require it should clearly import it and they should not import any other modules. This rule will definitely affect some design choices, pushing more responsibilities to the builder.
