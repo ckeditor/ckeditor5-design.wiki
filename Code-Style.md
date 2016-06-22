@@ -275,7 +275,7 @@ Enumerable constants (i.e. used as flag parameters or returned enums) should be 
 /**
  * Enum type that specifies relation between two positions.
  *
- * Possible values: `'AFTER'`, `'BEFORE'`, `'SAME'`.
+ * Possible values: `'after'`, `'before'`, `'same'`.
  *
  * @typedef {String} PositionRelation
  */
@@ -285,16 +285,16 @@ Enumerable constants (i.e. used as flag parameters or returned enums) should be 
  */
 function comparePositions( a, b ) {
 	// ...
-	return 'AFTER';
+	return 'after';
 	// ...
-	return 'BEFORE';
+	return 'before';
 	// ...
-	return 'SAME';
+	return 'same';
 }
 
 // ...
 
-if ( comparePositions( a, b ) == 'SAME' ) {
+if ( comparePositions( a, b ) == 'same' ) {
 	// ...
 }
 ```
