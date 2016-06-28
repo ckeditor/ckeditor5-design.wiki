@@ -1,3 +1,5 @@
+**// This documentation is 2 years old and outdated. CKEditor 5 is now is based on a Tree Data Model, still manipulated thought operations, enabling OT. More information about it should be available soon.**
+
 CKEditor 5 doesn't use any more a DOM as its main data model. Instead, it introduces a new data model that represents the editable contents. It is generally referenced as the "Document Model" and it has two representations: the **Linear Data** and the **Data Tree**.
 
 ## The Linear Data
