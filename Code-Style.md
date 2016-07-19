@@ -173,13 +173,8 @@ fooBar(
 
 ### Strict Mode
 
-* Strict mode **must be enforced**.
-
-The following must be the **first line in every JavaScript file**, after header comments:
-
-```javascript
-'use strict';
-```
+* Strict mode is automatically enabled in ES2105 modules, so explicit `'use strict';` must not be used.
+* Strict mode **must be enforced** in all code outside ES2015 modules (e.g. in CommonJS modules or in normal `<script>` tags). The following must be the **first line** (after header comments if they exist): `'use strict';`.
 
 ***
 
