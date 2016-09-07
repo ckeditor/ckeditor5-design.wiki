@@ -333,6 +333,27 @@ foo();
 foo();
 ```
 
+#### Linter (JSCS, JSHint) Annotations
+
+When using comments in order to change linter settings, follow these rules:
+
+1. When defining globals (e.g. native DOM objects) use `/* globals document, Range */`. For the sake of simplicity, do not use `:false` after global names (which prohibits overriding those variables).
+2. When wanting to ignore a specific line use:
+
+  ```js
+  foo(); // jscs:ignore
+  ```
+
+  Or:
+
+  ```js
+  // jscs:disable requireCurlyBraces, requireDotNotation
+  foo();
+  // jscs:enable requireCurlyBraces
+  ```
+
+  **Never** use `jscs:disable` without following `jscs:enable`. Therefore, it's recommended to use `jscs:ignore`.
+
 ***
 
 ### Visibility Levels
