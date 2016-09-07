@@ -9,6 +9,7 @@
 [Strings](#strings)<br>
 [Enumerables](#enumerables)<br>
 [Comments](#comments)<br>
+[Linter (JSCS, JSHint) Annotations](#linter-jscs-jshint-annotations)<br>
 [Visibility Levels](#visibility-levels) (public, protected and private)<br>
 [Getters](#getters)<br>
 [Order Within Class Definition](#order-within-class-definition)<br>
@@ -333,7 +334,7 @@ foo();
 foo();
 ```
 
-#### Linter (JSCS, JSHint) Annotations
+### Linter (JSCS, JSHint) Annotations
 
 When using comments in order to change linter settings, follow these rules:
 
