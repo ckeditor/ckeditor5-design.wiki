@@ -347,7 +347,7 @@ When using comments in order to change linter settings, follow these rules:
   Or:
 
   ```js
-  // jscs:disable requireCurlyBraces, requireDotNotation
+  // jscs:disable requireCurlyBraces
   foo();
   // jscs:enable requireCurlyBraces
   ```
