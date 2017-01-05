@@ -1,6 +1,6 @@
 **(tl;dr) This is about CKEditor 5, the next generation editing solution for web applications.**
 
-CKEditor has made a long road in more than 11 years of its existence. During this time, it was greatly improved in many aspects, becoming a rock-solid solution for web applications.
+CKEditor has come a long way in more than 11 years of its existence. During this time, it was greatly improved in many aspects, becoming a rock-solid solution for web applications.
 
 The Web itself changed during these years. New standards emerged together with new ways to consume information and share it. A much stronger understanding about the value of web content has developed, for the benefit of the present and the future of the world. JavaScript finally showed its power in the everyday life of people and the web technology evolved to become the first mandatory option for modern software.
 
