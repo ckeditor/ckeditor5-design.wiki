@@ -123,7 +123,7 @@ NOTE: Make sure to set `config.contentDirection` correctly.
 A bug fix for an existing feature:
 
 ```
-Fix: The editor will be great again. Closes: #3.
+Fix: The editor will be great again. Closes: #3. Closes: #4.
 ```
 
 Commit with updated the documentation:
@@ -156,7 +156,7 @@ Changelog
 
 ### Bug fixes
 
-* The editor will be great again. Closes: [#3](https://github.com/ckeditor/ckeditor5-dev/issue/3). ([a0b4ce8](https://github.com/ckeditor/ckeditor5-dev/commit/a0b4ce8))
+* The editor will be great again. Closes: [#3](https://github.com/ckeditor/ckeditor5-dev/issue/3). Closes: [#4](https://github.com/ckeditor/ckeditor5-dev/issue/4). ([a0b4ce8](https://github.com/ckeditor/ckeditor5-dev/commit/a0b4ce8))
 
 ### Other changes
 
