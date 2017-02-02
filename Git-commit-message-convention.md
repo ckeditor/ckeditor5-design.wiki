@@ -120,7 +120,7 @@ Now, RTL content will be rendered correctly.
 NOTE: Make sure to set `config.contentDirection` correctly.
 ```
 
-A bug fix for an existing feature:
+A bug fix for an existing feature (closes two tickets):
 
 ```
 Fix: The editor will be great again. Closes: #3. Closes: #4.
