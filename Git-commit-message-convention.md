@@ -1,0 +1,194 @@
+Every commit made *directly* to the `master` branch must follow the below convention. Based on commits in the `master` branch CKEditor 5's release tools will generate changelog entries for the current release.
+
+**Note:** Commits in the ticket branches are not analyzed in the changelog. In a case of ticket branches, **only merge commits** are analyzed.
+
+## Convention
+
+Commit message template:
+
+```
+Type: The short sentence about the commit.
+
+Optional description.
+
+NOTE: Special note to be marked in the changelog.
+
+BREAKING CHANGE: If any breaking changes were done, they need to be listed here.
+```
+
+Accepted types of the commit:
+
+<table>
+<thead>
+	<tr>
+		<th>Type</th>
+		<th>Release</th>
+		<th>Description</th>
+		<th>Changelog</th>
+	</tr>
+</thead>
+<tbody>
+	<tr>
+		<td>Feature</td>
+		<td><code>minor</code></td>
+		<td>A new feature.</td>
+		<td>Visible</td>
+	</tr>
+	<tr>
+		<td>Fix</td>
+		<td><code>patch</code></td>
+		<td>A bug fix.</td>
+		<td>Visible</td>
+	</tr>
+	<tr>
+		<td>Other</td>
+		<td><code>patch</code></td>
+		<td>An enhancement – when it's neither a bug fix nor a feature. For example – public API refactoring. Use it also if you don't want to admit that it was a bug ;).</td>
+		<td>Visible</td>
+	</tr>
+	<tr>
+		<td>Code style</td>
+		<td><code>patch</code></td>
+		<td>Our beloved code style improvements (used in the broad meaning of general code quality).</td>
+		<td>Hidden</td>
+	</tr>
+	<tr>
+		<td>Docs</td>
+		<td><code>patch</code></td>
+		<td>Update the documentation.</td>
+		<td>Hidden</td>
+	</tr>
+	<tr>
+		<td>Internal</td>
+		<td><code>patch</code></td>
+		<td>Other kinds of internal changes.</td>
+		<td>Hidden</td>
+	</tr>
+	<tr>
+		<td>Tests</td>
+		<td><code>patch</code></td>
+		<td>Changes in test files.</td>
+		<td>Hidden</td>
+	</tr>
+	<tr>
+		<td>Revert</td>
+		<td><code>patch</code></td>
+		<td>Revert of some commit.</td>
+		<td>Hidden</td>
+	</tr>
+	<tr>
+		<td>Release</td>
+		<td><code>patch</code></td>
+		<td>Special type of commit used by the release tools.</td>
+		<td>Hidden</td>
+	</tr>
+</tbody>
+</table>
+
+Each commit can contain additional notes which will be inserted to the changelog:
+
+<table>
+<thead>
+	<tr>
+		<th>Type</th>
+		<th>Is backward compatible?</th>
+	</tr>
+</thead>
+<tbody>
+	<tr>
+		<td><code>NOTE</code></td>
+		<td>Yes</td>
+	</tr>
+	<tr>
+		<td><code>BREAKING CHANGE</code></td>
+		<td>No</td>
+	</tr>
+</tbody>
+</table>
+
+If any visible change contains the `BREAKING CHANGE` note, the next release will be marked as `major` automatically.
+
+### Example commits
+
+A new feature without any breaking changes.
+
+```
+Feature: Added support for RTL languages. Closes: #1.
+
+Now, RTL content will be rendered correctly.
+
+NOTE: Make sure to set `config.contentDirection` correctly.
+```
+
+A bug fix for an existing feature:
+
+```
+Fix: The editor will be great again. Closes: #3.
+```
+
+Commit with updated the documentation:
+
+```
+Docs: Updated the README.
+```
+
+Commit which provides / changes the tests:
+
+```
+Tests: Introduced missing tests. Closes #5.
+```
+
+An enhancement which is not backward compatible. Public API has been changed:
+
+```
+Other: Extracted the `utils.moo()` to a separate package. Closes: #9.
+
+BREAKING CHANGE: The `util.moo()` is now available in the `moo` packages. See: #9.
+```
+
+For the above commits, changelog will look like:
+
+```md
+Changelog
+=========
+
+## [1.0.0](https://github.com/ckeditor/ckeditor5-dev/compare/v1.0.0...v0.0.1) (2017-01-04)
+
+### Bug fixes
+
+* The editor will be great again. Closes: [#3](https://github.com/ckeditor/ckeditor5-dev/issue/3). ([a0b4ce8](https://github.com/ckeditor/ckeditor5-dev/commit/a0b4ce8))
+
+### Other changes
+
+* Extracted the `utils.moo()` to a separate package. Thanks to [@CKEditor](https://github.com/CKEditor). ([e8cc04f](https://github.com/ckeditor/ckeditor5-dev/commit/e8cc04f))
+
+### Features
+
+* Added support for RTL languages. Closes: [#1](https://github.com/ckeditor/ckeditor5-dev/issue/1). ([adc59ed](https://github.com/ckeditor/ckeditor5-dev/commit/adc59ed))
+
+### BREAKING CHANGE
+
+* The `util.moo()` is now available in the `moo` packages. See: [#9](https://github.com/ckeditor/ckeditor5-dev/issue/9).
+
+### NOTE
+
+* Make sure to set `config.contentDirection` correctly.
+```
+
+## Handling pull requests
+
+When making a pull request its author may (it's recommended in the pull request template) propose a merge commit message.
+
+The reviewer's duty is to validate the proposed message and apply necessary changes (the PR's description can be edited). 
+
+Things like:
+
+* language and grammar of the message,
+* type of the change,
+* mentioned issue(s) number,
+* breaking changes
+* and any additional information
+
+should be checked and added if missing.
+
+As a reviewer, remember that the message will end up in the changelog and must be understandable in a broad context of the entire editor. It's not for you – it's for other developers.
