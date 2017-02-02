@@ -8,6 +8,7 @@
 * [Task Runner](./Task-Runner)
 * [Building](./Building)
 * [Testing](./Testing)
+* [Git commit message convention](./Git-commit-message-convention)
 * [CKEditor 5 Development Wiki](https://github.com/ckeditor/ckeditor5/wiki) (external page)
 
 ### Design
