@@ -13,7 +13,7 @@ Optional description.
 
 NOTE: Special note to be marked in the changelog.
 
-BREAKING CHANGE: If any breaking changes were done, they need to be listed here.
+BREAKING CHANGES: If any breaking changes were done, they need to be listed here.
 ```
 
 Accepted types of the commit:
@@ -100,13 +100,13 @@ Each commit can contain additional notes which will be inserted to the changelog
 		<td>Yes</td>
 	</tr>
 	<tr>
-		<td><code>BREAKING CHANGE</code></td>
+		<td><code>BREAKING CHANGES</code></td>
 		<td>No</td>
 	</tr>
 </tbody>
 </table>
 
-If any visible change contains the `BREAKING CHANGE` note, the next release will be marked as `major` automatically.
+If any visible change contains the `BREAKING CHANGES` note, the next release will be marked as `major` automatically.
 
 ### Example commits
 
@@ -166,7 +166,7 @@ Changelog
 
 * Added support for RTL languages. Closes: [#1](https://github.com/ckeditor/ckeditor5-dev/issue/1). ([adc59ed](https://github.com/ckeditor/ckeditor5-dev/commit/adc59ed))
 
-### BREAKING CHANGE
+### BREAKING CHANGES
 
 * The `util.moo()` is now available in the `moo` packages. See: [#9](https://github.com/ckeditor/ckeditor5-dev/issue/9).
 
