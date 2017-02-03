@@ -442,14 +442,12 @@ class Position {
 }
 ```
 
-Getter should feel like a natural property. There are several rules you have to follow when creating getters:
-* they are fast:
- * avoid using loops,
- * avoid calling methods of this instance unless you are sure that their performance / complexity won't change in the future (i.e. using helper functions is okay),
- * do not call methods of objects of other classes (this is too risky, we won't remember to control their performance / complexity),
-* they do not throw,
-* they do not change object state,
-* they do not return new instances of an object every time (so `foo.bar == foo.bar` is true). It is okay to create a new instance for the first call and cache it if it's possible.
+Getter should feel like a natural property. There are several recommendations to follow when creating getters:
+
+* they should be fast,
+* they should not throw,
+* they should not change object state,
+* they should not return new instances of an object every time (so `foo.bar == foo.bar` is true); it is okay to create a new instance for the first call and cache it if it's possible.
 
 ***
 
@@ -479,7 +477,7 @@ The outer most `describe()` calls should create meaningful groups, so when all t
 
 ```js
 describe( 'Editor', () => {
-	describe( 'constructor', () => {
+	describe( 'constructor()', () => {
 		it( ... );
 	} );
 
