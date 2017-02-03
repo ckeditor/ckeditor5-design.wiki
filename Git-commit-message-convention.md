@@ -1,6 +1,6 @@
 Every commit made *directly* to the `master` branch must follow the below convention. Based on commits in the `master` branch CKEditor 5's release tools will generate changelog entries for the current release.
 
-**Note:** Commits in the ticket branches are not analyzed in the changelog. In a case of ticket branches, **only merge commits** are analyzed.
+**Note:** Commits in the ticket branches are not analyzed in the changelog and do not have to follow any specific convention (other than finishing sentences with periods). In a case of ticket branches, **only merge commits are analyzed**.
 
 ## Convention
 
