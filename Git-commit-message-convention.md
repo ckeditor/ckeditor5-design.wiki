@@ -7,13 +7,14 @@ Every commit made *directly* to the `master` branch must follow the below conven
 Commit message template:
 
 ```
-Type: The short sentence about the commit.
+Type: The short sentence about the commit. Closes #XXX.
 
 Optional description.
 
 NOTE: Special note to be marked in the changelog.
 
-BREAKING CHANGES: If any breaking changes were done, they need to be listed here.
+BREAKING CHANGE: If any breaking changes were done, they need to be listed here.
+BREAKING CHANGE: Another breaking change if needed. Closes #YYY.
 ```
 
 Accepted types of the commit:
@@ -37,7 +38,7 @@ Accepted types of the commit:
 	<tr>
 		<td>Fix</td>
 		<td><code>patch</code></td>
-		<td>A bug fix.</td>
+		<td>A bug fix. Should also be used for enhancements if they don't introduce new features at the same time.</td>
 		<td>Visible</td>
 	</tr>
 	<tr>
@@ -55,7 +56,7 @@ Accepted types of the commit:
 	<tr>
 		<td>Docs</td>
 		<td><code>patch</code></td>
-		<td>Update the documentation.</td>
+		<td>Updated documentation.</td>
 		<td>Hidden</td>
 	</tr>
 	<tr>
@@ -100,20 +101,20 @@ Each commit can contain additional notes which will be inserted to the changelog
 		<td>Yes</td>
 	</tr>
 	<tr>
-		<td><code>BREAKING CHANGES</code></td>
+		<td><code>BREAKING CHANGES</code> or <code>BREAKING CHANGE</code></td>
 		<td>No</td>
 	</tr>
 </tbody>
 </table>
 
-If any visible change contains the `BREAKING CHANGES` note, the next release will be marked as `major` automatically.
+If any visible change contains the `BREAKING CHANGE` note, the next release will be marked as `major` automatically.
 
 ### Example commits
 
 A new feature without any breaking changes.
 
 ```
-Feature: Added support for RTL languages. Closes: #1.
+Feature: Added support for RTL languages. Closes #1.
 
 Now, RTL content will be rendered correctly.
 
@@ -123,7 +124,7 @@ NOTE: Make sure to set `config.contentDirection` correctly.
 A bug fix for an existing feature (closes two tickets):
 
 ```
-Fix: The editor will be great again. Closes: #3. Closes: #4.
+Fix: The editor will be great again. Closes #3. Closes #4.
 ```
 
 Commit with updated the documentation:
@@ -141,9 +142,9 @@ Tests: Introduced missing tests. Closes #5.
 An enhancement which is not backward compatible. Public API has been changed:
 
 ```
-Other: Extracted the `utils.moo()` to a separate package. Closes: #9.
+Other: Extracted the `utils.moo()` to a separate package. Closes #9.
 
-BREAKING CHANGE: The `util.moo()` is now available in the `moo` packages. See: #9.
+BREAKING CHANGE: The `util.moo()` is now available in the `moo` packages. See #9.
 ```
 
 For the above commits, changelog will look like:
@@ -156,7 +157,7 @@ Changelog
 
 ### Bug fixes
 
-* The editor will be great again. Closes: [#3](https://github.com/ckeditor/ckeditor5-dev/issue/3). Closes: [#4](https://github.com/ckeditor/ckeditor5-dev/issue/4). ([a0b4ce8](https://github.com/ckeditor/ckeditor5-dev/commit/a0b4ce8))
+* The editor will be great again. Closes [#3](https://github.com/ckeditor/ckeditor5-dev/issue/3). Closes [#4](https://github.com/ckeditor/ckeditor5-dev/issue/4). ([a0b4ce8](https://github.com/ckeditor/ckeditor5-dev/commit/a0b4ce8))
 
 ### Other changes
 
@@ -164,11 +165,11 @@ Changelog
 
 ### Features
 
-* Added support for RTL languages. Closes: [#1](https://github.com/ckeditor/ckeditor5-dev/issue/1). ([adc59ed](https://github.com/ckeditor/ckeditor5-dev/commit/adc59ed))
+* Added support for RTL languages. Closes [#1](https://github.com/ckeditor/ckeditor5-dev/issue/1). ([adc59ed](https://github.com/ckeditor/ckeditor5-dev/commit/adc59ed))
 
 ### BREAKING CHANGES
 
-* The `util.moo()` is now available in the `moo` packages. See: [#9](https://github.com/ckeditor/ckeditor5-dev/issue/9).
+* The `util.moo()` is now available in the `moo` packages. See [#9](https://github.com/ckeditor/ckeditor5-dev/issue/9).
 
 ### NOTE
 
