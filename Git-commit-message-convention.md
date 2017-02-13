@@ -193,3 +193,7 @@ Things like:
 should be checked and added if missing.
 
 As a reviewer, remember that the message will end up in the changelog and must be understandable in a broad context of the entire editor. It's not for you – it's for other developers.
+
+When closing a PR remember to copy the source of the message to the textarea with the merge commit message:
+
+![Screencast showing how to copy the suggested merge commit message to a proper box when closing a PR](https://raw.githubusercontent.com/ckeditor/ckeditor5-design/assets/closing-a-pr.gif)
