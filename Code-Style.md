@@ -456,7 +456,7 @@ Getter should feel like a natural property. There are several recommendations to
 Within class definition the methods and properties should be ordered as follows:
 
 1. constructor,
-1. gettters/setters,
+1. getters/setters,
 1. iterators,
 1. public instance methods,
 1. public static methods,
