@@ -167,6 +167,8 @@ Changelog
 
 * Added support for RTL languages. Closes [#1](https://github.com/ckeditor/ckeditor5-dev/issue/1). ([adc59ed](https://github.com/ckeditor/ckeditor5-dev/commit/adc59ed))
 
+   Now, RTL content will be rendered correctly.
+
 ### BREAKING CHANGES
 
 * The `util.moo()` is now available in the `moo` packages. See [#9](https://github.com/ckeditor/ckeditor5-dev/issue/9).
