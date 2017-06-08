@@ -1,13 +1,13 @@
 Every commit made *directly* to the `master` branch must follow the below convention. Based on commits in the `master` branch CKEditor 5's release tools will generate changelog entries for the current release.
 
-**Note:** Commits in the ticket branches are not analyzed in the changelog and do not have to follow any specific convention (other than finishing sentences with periods). In a case of ticket branches, **only merge commits are analyzed**.
+**Note:** Commits in the ticket branches are not analyzed in the changelog and do not have to follow any specific convention (other than finishing sentences with periods). In case of ticket branches, **only merge commits are analyzed**.
 
 ## Convention
 
 Commit message template:
 
 ```
-Type: The short sentence about the commit. Closes #XXX.
+Type: A short sentence about the commit. Closes #XXX.
 
 Optional description.
 
@@ -17,7 +17,7 @@ BREAKING CHANGE: If any breaking changes were done, they need to be listed here.
 BREAKING CHANGE: Another breaking change if needed. Closes #YYY.
 ```
 
-Accepted types of the commit:
+Accepted commit types:
 
 <table>
 <thead>
@@ -38,13 +38,13 @@ Accepted types of the commit:
 	<tr>
 		<td>Fix</td>
 		<td><code>patch</code></td>
-		<td>A bug fix. Should also be used for enhancements if they don't introduce new features at the same time.</td>
+		<td>A bug fix. Should also be used for enhancements if they do not introduce new features at the same time.</td>
 		<td>Visible</td>
 	</tr>
 	<tr>
 		<td>Other</td>
 		<td><code>patch</code></td>
-		<td>An enhancement – when it's neither a bug fix nor a feature. For example – public API refactoring. Use it also if you don't want to admit that it was a bug ;).</td>
+		<td>An enhancement – when it is neither a bug fix nor a feature. For example – public API refactoring. Use it also if you do not want to admit that it was a bug ;).</td>
 		<td>Visible</td>
 	</tr>
 	<tr>
@@ -80,7 +80,7 @@ Accepted types of the commit:
 	<tr>
 		<td>Release</td>
 		<td><code>patch</code></td>
-		<td>Special type of commit used by the release tools.</td>
+		<td>A special type of commit used by the release tools.</td>
 		<td>Hidden</td>
 	</tr>
 </tbody>
@@ -116,7 +116,7 @@ A new feature without any breaking changes.
 ```
 Feature: Added support for RTL languages. Closes #1.
 
-Now, RTL content will be rendered correctly.
+RTL content will now be rendered correctly.
 
 NOTE: Make sure to set `config.contentDirection` correctly.
 ```
@@ -142,12 +142,12 @@ Tests: Introduced missing tests. Closes #5.
 An enhancement which is not backward compatible. Public API has been changed:
 
 ```
-Other: Extracted the `utils.moo()` to a separate package. Closes #9.
+Other: Extracted `utils.moo()` to a separate package. Closes #9.
 
-BREAKING CHANGE: The `util.moo()` is now available in the `moo` packages. See #9.
+BREAKING CHANGE: The `util.moo()` method is now available in the `moo` packages. See #9.
 ```
 
-For the above commits, changelog will look like:
+For the commits above the changelog will look like this:
 
 ```md
 Changelog
@@ -161,17 +161,17 @@ Changelog
 
 ### Other changes
 
-* Extracted the `utils.moo()` to a separate package. Thanks to [@CKEditor](https://github.com/CKEditor). ([e8cc04f](https://github.com/ckeditor/ckeditor5-dev/commit/e8cc04f))
+* Extracted `utils.moo()` to a separate package. Thanks to [@CKEditor](https://github.com/CKEditor). ([e8cc04f](https://github.com/ckeditor/ckeditor5-dev/commit/e8cc04f))
 
 ### Features
 
 * Added support for RTL languages. Closes [#1](https://github.com/ckeditor/ckeditor5-dev/issue/1). ([adc59ed](https://github.com/ckeditor/ckeditor5-dev/commit/adc59ed))
 
-   Now, RTL content will be rendered correctly.
+   RTL content will now be rendered correctly.
 
 ### BREAKING CHANGES
 
-* The `util.moo()` is now available in the `moo` packages. See [#9](https://github.com/ckeditor/ckeditor5-dev/issue/9).
+* The `util.moo()` method is now available in the `moo` packages. See [#9](https://github.com/ckeditor/ckeditor5-dev/issue/9).
 
 ### NOTE
 
@@ -180,7 +180,7 @@ Changelog
 
 ## Handling pull requests
 
-When making a pull request its author may (it's recommended in the pull request template) propose a merge commit message.
+When making a pull request its author may (it is recommended in the pull request template) propose a merge commit message.
 
 The reviewer's duty is to validate the proposed message and apply necessary changes (the PR's description can be edited). 
 
@@ -194,7 +194,7 @@ Things like:
 
 should be checked and added if missing.
 
-As a reviewer, remember that the message will end up in the changelog and must be understandable in a broad context of the entire editor. It's not for you – it's for other developers.
+As a reviewer, remember that the message will end up in the changelog and must be understandable in a broad context of the entire editor. It is not for you – it is for other developers.
 
 When closing a PR remember to copy the source of the message to the textarea with the merge commit message:
 
