@@ -1,4 +1,16 @@
-Unlike version 4, CKEditor 5 will not be made of a single codebase anymore. The revised architecture has been divided into the following building blocks, each one fulfilling a different scope:
+<hr>
+<hr>
+
+<p align=center>⚠⚠ ⚠⚠ ⚠⚠
+
+<p align=center>This wiki <a href="https://github.com/ckeditor/ckeditor5-design/issues/186">served in the early days of CKEditor 5 development</a> and can be <strong>severely outdated</strong>.
+
+<p align=center>Refer to the <a href="http://docs.ckeditor.com/ckeditor5/latest">official CKEditor 5 documentation</a> for up-to-date information.
+
+<hr>
+<hr>
+
+<br><br><br>Unlike version 4, CKEditor 5 will not be made of a single codebase anymore. The revised architecture has been divided into the following building blocks, each one fulfilling a different scope:
 
 * **CKEditor Library**: the heart of the project. A generic library for editing.
 * **CKEditor UI Library**: a reusable set of UI elements targeted to editing solutions.
