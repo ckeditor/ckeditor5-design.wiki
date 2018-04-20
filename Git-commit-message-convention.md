@@ -1,3 +1,17 @@
+<hr>
+<hr>
+
+<p align=center>⚠⚠ ⚠⚠ ⚠⚠
+
+<p align=center>This wiki <a href="https://github.com/ckeditor/ckeditor5-design/issues/186">served in the early days of CKEditor 5 development</a> and can be <strong>severely outdated</strong>.
+
+<p align=center>Refer to the <a href="http://docs.ckeditor.com/ckeditor5/latest">official CKEditor 5 documentation</a> for up-to-date information.
+
+<hr>
+<hr>
+
+<br><br><br>
+
 Every commit made *directly* to the `master` branch must follow the below convention. Based on commits in the `master` branch CKEditor 5's release tools will generate changelog entries for the current release.
 
 **Note:** Commits in the ticket branches are not analyzed in the changelog and do not have to follow any specific convention (other than finishing sentences with periods). In case of ticket branches, **only merge commits are analyzed**.
