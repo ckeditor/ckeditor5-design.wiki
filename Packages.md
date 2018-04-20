@@ -1,3 +1,17 @@
+<hr>
+<hr>
+
+<p align=center>⚠⚠ ⚠⚠ ⚠⚠
+
+<p align=center>This wiki <a href="https://github.com/ckeditor/ckeditor5-design/issues/186">served in the early days of CKEditor 5 development</a> and can be <strong>severely outdated</strong>.
+
+<p align=center>Refer to the <a href="http://docs.ckeditor.com/ckeditor5/latest">official CKEditor 5 documentation</a> for up-to-date information.
+
+<hr>
+<hr>
+
+<br><br><br>
+
 Packages are the main building block of CKEditor 5. They let the developers organize their code into components, so other developers can then easily install and reuse them.
 
 [npm.js](https://www.npmjs.com/) was [originally introduced](https://www.npmjs.com/about) as package manager for [Node.js](http://nodejs.org/). After a couple of years of a market fragmentation it became **the JavaScript package manager**, the leading solution for all types of JavaScript related projects – both client and server side. Actually, the differentiation between client and server side code faded thanks to Node.js (significant part of CKEditor 5 code base will be able to run on the client and server). Hence, we decided to adopt npm.js as CKEditor's package manager.
