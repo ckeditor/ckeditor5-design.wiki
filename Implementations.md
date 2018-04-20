@@ -1,3 +1,17 @@
+<hr>
+<hr>
+
+<p align=center>⚠⚠ ⚠⚠ ⚠⚠
+
+<p align=center>This wiki <a href="https://github.com/ckeditor/ckeditor5-design/issues/186">served in the early days of CKEditor 5 development</a> and can be <strong>severely outdated</strong>.
+
+<p align=center>Refer to the <a href="http://docs.ckeditor.com/ckeditor5/latest">official CKEditor 5 documentation</a> for up-to-date information.
+
+<hr>
+<hr>
+
+<br><br><br>
+
 **Working Draft**
 
 Implementations represent the final product of the whole CKEditor project. They make use of the building blocks of CKEditor (CKEditor Library, UI and plugins), bringing to light the editing solutions to be used by developers inside their applications.
