@@ -1,3 +1,15 @@
+<hr>
+<hr>
+
+<p align=center>⚠⚠ This wiki <a href="https://github.com/ckeditor/ckeditor5-design/issues/186">served in the early days of CKEditor 5 development</a> and can be <strong>severely outdated</strong>. ⚠⚠
+
+<p align=center>Refer to the <a href="http://docs.ckeditor.com/ckeditor5/latest">official CKEditor 5 documentation</a> for up-to-date information.
+
+<hr>
+<hr>
+
+<br><br><br>
+
 ## ECMAScript 6+ (2015, 2016...)
 
 With CKEditor 5 we are adhering to the most up-to-date web standards in order to design and develop a powerful and modern application. Because of this, in fact, we opted to support modern browsers, exclusively.
