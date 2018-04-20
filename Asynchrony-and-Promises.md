@@ -1,4 +1,16 @@
-Several editor operations are asynchronous, like the creation of instances and file pasting. In an attempt to uniformize (and modernize) the way such operations are handled, we're adopting the [Promises](http://exploringjs.com/es6/ch_promises.html) approach.
+<hr>
+<hr>
+
+<p align=center>⚠⚠ ⚠⚠ ⚠⚠
+
+<p align=center>This wiki <a href="https://github.com/ckeditor/ckeditor5-design/issues/186">served in the early days of CKEditor 5 development</a> and can be <strong>severely outdated</strong>.
+
+<p align=center>Refer to the <a href="http://docs.ckeditor.com/ckeditor5/latest">official CKEditor 5 documentation</a> for up-to-date information.
+
+<hr>
+<hr>
+
+<br><br><br>Several editor operations are asynchronous, like the creation of instances and file pasting. In an attempt to uniformize (and modernize) the way such operations are handled, we're adopting the [Promises](http://exploringjs.com/es6/ch_promises.html) approach.
 
 ## The Promise API
 
