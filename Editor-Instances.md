@@ -1,3 +1,17 @@
+<hr>
+<hr>
+
+<p align=center>⚠⚠ ⚠⚠ ⚠⚠
+
+<p align=center>This wiki <a href="https://github.com/ckeditor/ckeditor5-design/issues/186">served in the early days of CKEditor 5 development</a> and can be <strong>severely outdated</strong>.
+
+<p align=center>Refer to the <a href="http://docs.ckeditor.com/ckeditor5/latest">official CKEditor 5 documentation</a> for up-to-date information.
+
+<hr>
+<hr>
+
+<br><br><br>
+
 One core concept of CKEditor 5 is that every editor created in a page is an "editor instance", being it an instance of the `Editor` class. Such instances provide the API entry point to manage existing editors in the page.
 
 ## Creating an Editor Instance
