@@ -1,3 +1,15 @@
+<hr>
+<hr>
+
+<p align=center>⚠⚠ This wiki <a href="https://github.com/ckeditor/ckeditor5-design/issues/186">served in the early days of CKEditor 5 development</a> and can be <strong>severely outdated</strong>. ⚠⚠
+
+<p align=center>Refer to the <a href="http://docs.ckeditor.com/ckeditor5/latest">official CKEditor 5 documentation</a> for up-to-date information.
+
+<hr>
+<hr>
+
+<br><br><br>
+
 It's common for JavaScript projects to use task runners – a Node.JS tools for building a simple command line interface. CKEditor 5 incorporates Gulp, which can be quickly described as:
 
 > Gulp is a JavaScript build system, node.js-based task runner like Grunt. Gulp uses streams and code-over-configuration for a simpler and more intuitive build process.
